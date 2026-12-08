@@ -1,0 +1,783 @@
+<!-- ACAC Group — phần nội dung dán vào khối Custom HTML trong WordPress (Pages > Add New). -->
+<!-- Chỉ còn phần nội dung trang (đã bỏ phần khai báo tài liệu, phần head và mọi đoạn script). CSS nằm ở file acac-wordpress-css.css. -->
+<div class="acac-wp">
+<div class="topbar"><div class="wrap">
+  <span>Trụ sở: Tầng 9, Tòa nhà Zodiac, Số 1 Ngõ 19 Duy Tân, Cầu Giấy, Hà Nội</span>
+  <span>Hotline/Zalo: <a href="tel:0964634525"><b>0964 634 525</b></a></span>
+  <span>Email: <a href="mailto:hocvienacac@gmail.com">hocvienacac@gmail.com</a></span>
+  <span>Giờ làm việc: 8:30 – 18:00</span>
+</div></div>
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="#ve-acac" aria-label="Về ACAC">
+    <span class="mark">ACAC</span>
+    <span class="sub">ACAC GROUP<br/>Build a Value – Build a Success</span>
+  </a>
+  <nav class="main" id="mainnav">
+    <a href="#ve-acac" class="">VỀ ACAC</a>
+    <a href="#dich-vu" class="">DỊCH VỤ KẾ TOÁN</a>
+    <a href="#khoa-hoc" class="">KHÓA HỌC KẾ TOÁN</a>
+    <a href="#chu-dn" class="">KHÓA HỌC CHỦ DN</a>
+    <a href="#dich-vu-khac" class="">DỊCH VỤ KHÁC</a>
+    <a href="#thu-vien" class="">THƯ VIỆN KIẾN THỨC</a>
+    <a href="#cam-nhan" class="">CẢM NHẬN</a>
+  </nav>
+</div></header>
+
+<main id="top">
+
+<!-- ================= TRANG 1: VỀ ACAC ================= -->
+<div class="page" id="ve-acac">
+  <div class="hero hero-main"><div class="wrap">
+    <div class="hero-text">
+      <p class="hero-eyebrow">ACAC Group · Công ty Cổ phần ACAC Academy</p>
+      <h1><span class="sent">KIẾN TẠO HỆ THỐNG.</span> <span class="sent red">NÂNG TẦM CON NGƯỜI.</span> <span class="sent sent3">ĐỒNG HÀNH <span class="keep">THỊNH&nbsp;VƯỢNG.</span></span></h1>
+      <p class="lead">Dịch vụ – Tư vấn – Huấn luyện Tài chính · Kế toán · Thuế. Một nền tảng – ba giá trị: xây hệ thống cho doanh nghiệp, huấn luyện con người, mở rộng mạng lưới toàn quốc.</p>
+      <div class="hero-stats">
+        <div class="hstat"><b>16+</b><span>Năm thực chiến</span></div>
+        <div class="hstat"><b>200+</b><span>Doanh nghiệp</span></div>
+        <div class="hstat"><b>1.500+</b><span>Học viên trực tiếp</span></div>
+      </div>
+      <div class="cta">
+        <a href="#linh-vuc" class="btn">Tìm hiểu ACAC</a>
+        <a href="#lien-he" class="btn btn-white">Liên hệ ACAC</a>
+      </div>
+    </div>
+    <div class="hero-video" role="img" aria-label="Video giới thiệu ACAC Group – 2 phút">
+      <div class="play">▶</div>
+      <p>[Video giới thiệu ACAC Group – 2 phút]</p>
+    </div>
+  </div></div>
+
+  <section class="blk" style="padding-bottom:0"><div class="wrap">
+    <div class="sec-head"><span class="tag">Những con số</span>
+      <h2>NHỮNG CON SỐ CỦA ACAC</h2></div>
+    <div class="stats" style="margin-top:0">
+      <div class="stat"><b>1.000+</b><span>kế toán trưởng được đồng hành</span></div>
+      <div class="stat"><b>80+</b><span>khóa huấn luyện đã khai giảng</span></div>
+      <div class="stat"><b>20.000+</b><span>thành viên cộng đồng kế toán thực chiến</span></div>
+      <div class="stat"><b>8.000+</b><span>khách hàng đã sử dụng sản phẩm ACAC</span></div>
+      <div class="stat"><b>500+</b><span>độc giả sở hữu sách “Kế toán trưởng Bản lĩnh Tài năng”</span></div>
+      <div class="stat"><b>9</b><span>nhóm ngành nghề doanh nghiệp đã đồng hành</span></div>
+    </div>
+    <p class="note" style="margin-top:14px">Số liệu ACAC tự thống kê đến tháng 12/2026, theo Hồ sơ năng lực ACAC 2026.</p>
+  </div></section>
+
+  <section class="blk" id="linh-vuc"><div class="wrap">
+    <div class="sec-head"><span class="tag">Bốn lĩnh vực hoạt động</span>
+      <h2>ACAC TRIỂN KHAI 4 LĨNH VỰC, XOAY QUANH MỘT TRỤC: TÀI CHÍNH – KẾ TOÁN – THUẾ</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>1. Dịch vụ Tài chính – Kế toán – Thuế</h3><p>Dành cho doanh nghiệp: xây dựng hệ thống TCKT, kế toán – thuế trọn gói, kế toán trưởng đồng hành, rà soát sổ sách và rủi ro thuế, báo cáo quản trị và CFO đồng hành.</p><a href="#dich-vu" class="btn small">Xem 8 gói dịch vụ</a></div>
+      <div class="card"><h3>2. Tư vấn &amp; Coaching CEO</h3><p>Dành cho chủ doanh nghiệp: coaching hệ thống TCKT 1:1 trên số liệu thật của chính doanh nghiệp, tư vấn theo vụ việc và chương trình Quản trị TCKT dành cho CEO.</p><a href="#chu-dn" class="btn small">Xem chương trình CEO</a></div>
+      <div class="card"><h3>3. Đào tạo &amp; Huấn luyện</h3><p>Dành cho người làm nghề kế toán và CEO: Kế toán trưởng Bản lĩnh Tài năng, Kế toán tổng hợp chuyên nghiệp, Ứng dụng AI chuyên sâu trong TCKT, đào tạo in-house theo yêu cầu.</p><a href="#khoa-hoc" class="btn small">Xem các khóa học</a></div>
+      <div class="card"><h3>4. Tri thức &amp; Cộng đồng</h3><p>Sách “Kế toán trưởng Bản lĩnh Tài năng”, hội thảo chuyên môn online miễn phí, nền tảng e-learning và cộng đồng kế toán thực chiến hơn 20.000 thành viên.</p><a href="#thu-vien" class="btn small">Vào thư viện kiến thức</a></div>
+    </div>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Về chúng tôi</span>
+      <h2>VỀ CHÚNG TÔI — ACAC GROUP</h2>
+      <p>ACAC ra đời từ thực tế: rất nhiều doanh nghiệp Việt có doanh thu nhưng không có hệ thống tài chính – kế toán đủ tin cậy để ra quyết định; và rất nhiều kế toán giỏi chuyên môn nhưng thiếu bản lĩnh, thiếu hệ thống để bước lên vị trí kế toán trưởng. ACAC giải quyết cả hai đầu của bài toán đó — bằng dịch vụ làm thật trên số liệu doanh nghiệp, và bằng huấn luyện để con người tự vận hành được hệ thống sau khi ACAC rút đi.</p></div>
+    <div class="video-frame">
+      <div class="play">▶</div>
+      <h3>Video giới thiệu ACAC Group (2 phút)</h3>
+      <p>ACAC cung cấp file video thật khi bàn giao website chính thức. Khung này giữ đúng vị trí và kích thước của video trong bản thiết kế cuối.</p>
+    </div>
+    <div class="card" style="margin-top:22px">
+      <p class="big-quote">“Con số luôn nói sự thật sớm hơn mọi bản báo cáo. Điều doanh nghiệp cần là người đủ năng lực để nghe được sự thật ấy và biến nó thành quyết định đúng.”</p>
+      <p style="margin:0"><b>Hòa Lê</b> — Chủ tịch HĐQT kiêm Tổng Giám đốc, người đại diện ACAC Academy · Thư ngỏ từ nhà sáng lập</p>
+    </div>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="sec-head"><span class="tag">Hành trình phát triển</span><h2>TỪ KHỞI ĐẦU 2022 ĐẾN HỆ SINH THÁI 2030</h2></div>
+    <div class="timeline">
+      <div class="tl-item"><div class="yr">2022 – 2023</div><div><h3>Khởi đầu</h3><p style="color:var(--muted);margin:0">Ra mắt thương hiệu ACAC Academy, khai giảng khóa Kế toán trưởng đầu tiên, ký kết hợp tác với Học viện Quốc tế Cezan.</p></div></div>
+      <div class="tl-item"><div class="yr">2024</div><div><h3>Mở rộng</h3><p style="color:var(--muted);margin:0">Xuất bản sách “Kế toán trưởng Bản lĩnh Tài năng”, ra mắt chương trình Quản trị TCKT cho CEO, triển khai chuỗi tọa đàm “Bí kíp vàng”.</p></div></div>
+      <div class="tl-item"><div class="yr">2025 – 2026</div><div><h3>Bứt phá</h3><p style="color:var(--muted);margin:0">Đồng hành cùng hơn 200 doanh nghiệp; hợp tác với Vitech và Đại học Thương mại; tư vấn Sổ tay kế toán cho Đài Truyền hình Việt Nam; tiên phong đào tạo ứng dụng AI trong tài chính – kế toán – thuế.</p></div></div>
+      <div class="tl-item"><div class="yr">2027 – 2030</div><div><h3>Vươn tầm</h3><p style="color:var(--muted);margin:0">Tái cấu trúc ACAC Group, phát triển mạng lưới công ty thành viên toàn quốc, hoàn thiện hệ sinh thái dịch vụ – đào tạo – công nghệ.</p></div></div>
+    </div>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Định hướng</span><h2>TẦM NHÌN – SỨ MỆNH – TRIẾT LÝ</h2></div>
+    <div class="grid g3">
+      <div class="card"><h3 style="color:var(--red)">Tầm nhìn 2030</h3><p>Trở thành một trong những hệ sinh thái tài chính kế toán, quản trị và phát triển nguồn nhân lực uy tín hàng đầu Việt Nam.</p></div>
+      <div class="card"><h3 style="color:var(--red)">Sứ mệnh</h3><p>Kiến tạo hệ thống vững mạnh cho doanh nghiệp, nâng tầm năng lực con người và đồng hành cùng đối tác phát triển bền vững.</p></div>
+      <div class="card"><h3 style="color:var(--red)">Triết lý</h3><p>Lấy giá trị thực làm nền tảng, con người làm trung tâm, hệ thống làm sức mạnh và phát triển bền vững làm mục tiêu.</p></div>
+    </div>
+    <h3 style="margin:34px 0 16px">Định hướng chiến lược 2027 – 2030</h3>
+    <div class="grid g2">
+      <div class="card"><h3>1. Kiến tạo hệ thống</h3><p>Dịch vụ tài chính – kế toán – thuế chuẩn hóa cho doanh nghiệp vừa và nhỏ (SMEs).</p></div>
+      <div class="card"><h3>2. Nâng tầm con người</h3><p>Huấn luyện kế toán trưởng, kế toán và CEO với cam kết đầu ra rõ ràng.</p></div>
+      <div class="card"><h3>3. Mạng lưới toàn quốc</h3><p>79 công ty thành viên — một thương hiệu, một chuẩn chất lượng trên toàn quốc.</p></div>
+      <div class="card"><h3>4. Công nghệ &amp; AI</h3><p>Số hóa dịch vụ, đào tạo và quản trị trên nền tảng công nghệ và trí tuệ nhân tạo.</p></div>
+    </div>
+    <div class="card" style="margin-top:22px;text-align:center">
+      <p class="big-quote" style="margin:0">“Mỗi CEO hiểu số – mỗi kế toán trưởng đủ bản lĩnh dẫn dắt tài chính doanh nghiệp.”</p>
+    </div>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="sec-head"><span class="tag">Giá trị cốt lõi</span><h2>4 GIÁ TRỊ CỐT LÕI: TÍN – TÂM – TRÍ – NHÂN</h2></div>
+    <div class="grid g2">
+      <div class="card value-card"><div class="letter">TÍN</div><h3>Uy tín dẫn đường</h3><ul class="tick"><li>Làm đúng điều đã cam kết</li><li>Trách nhiệm đến cùng</li><li>Trung thực, chủ động nhận và sửa sai sót</li></ul></div>
+      <div class="card value-card"><div class="letter">TÂM</div><h3>Khách hàng là trung tâm</h3><ul class="tick"><li>Lắng nghe để hiểu đúng vấn đề thật</li><li>Không làm qua loa cho xong việc</li><li>Luôn chọn điều thực sự giúp ích khách hàng</li></ul></div>
+      <div class="card value-card"><div class="letter">TRÍ</div><h3>Đổi mới tiên phong</h3><ul class="tick"><li>Chủ động cập nhật chính sách, kiến thức mới</li><li>Dám đề xuất cách làm hiệu quả hơn</li><li>Ứng dụng công nghệ và AI có kiểm soát</li></ul></div>
+      <div class="card value-card"><div class="letter">NHÂN</div><h3>Nhân tài là tài sản</h3><ul class="tick"><li>Tôn trọng và phối hợp như một đội</li><li>Sẵn sàng chia sẻ tri thức nghề nghiệp</li><li>Xây môi trường để mỗi người cùng lớn lên</li></ul></div>
+    </div>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Đội ngũ chuyên gia</span><h2>CHUYÊN GIA ACAC — NGƯỜI LÀM THẬT, DẠY THẬT</h2></div>
+    <div class="grid g3" id="expert-grid"><div class="card expert"><div class="avatar"><span class="ini">HL</span><span class="exp">16+ năm kinh nghiệm</span></div><h3>Hòa Lê</h3><p class="role">Nhà sáng lập — Chủ tịch HĐQT kiêm Tổng Giám đốc</p><p>CMA Australia, Chứng chỉ Kế toán trưởng, tác giả sách “Kế toán trưởng Bản lĩnh Tài năng”. Cố vấn và setup phòng tài chính – kế toán cho hơn 200 doanh nghiệp; chủ trì tư vấn Sổ tay kế toán cho Đài Truyền hình Việt Nam và 21 đơn vị thành viên.</p><blockquote>“Không dạy lý thuyết suông — mọi thứ phải ứng dụng được ngay trên doanh nghiệp.”</blockquote></div><div class="card expert"><div class="avatar"><span class="ini">ĐS</span><span class="exp">10+ năm kinh nghiệm</span></div><h3>Đỗ Thanh Sơn</h3><p class="role">Giám đốc Nghiên cứu &amp; Phát triển sản phẩm</p><p>Chuyên gia kiểm toán, đã kiểm toán hơn 40 doanh nghiệp; giảng viên chương trình Kế toán tổng hợp chuyên nghiệp của ACAC.</p><blockquote>“Hiểu sổ sách bằng con mắt kiểm toán viên — biết rủi ro nằm ở đâu trước khi nó xảy ra.”</blockquote></div><div class="card expert"><div class="avatar"><span class="ini">DQ</span><span class="exp">9 năm kinh nghiệm</span></div><h3>Đào Quang Dũng</h3><p class="role">Chuyên gia tư vấn — Kế toán trưởng</p><p>Tốt nghiệp Học viện Tài chính; Kế toán trưởng Công ty CP Y tế Hưng Hà Phố Nối; trực tiếp setup quy trình tài chính – kế toán cho Solist, Elepharma, Ginger và Skymond.</p></div><div class="card expert"><div class="avatar"><span class="ini">BH</span><span class="exp">13 năm kinh nghiệm</span></div><h3>Bùi Thị Thu Hướng</h3><p class="role">Chuyên gia tư vấn kế toán – thuế</p><p>Tốt nghiệp Đại học Kinh tế Quốc dân (loại Giỏi); Kế toán trưởng Nevigroup; trưởng nhóm kế toán tổng hợp tại Xây dựng Hợp Lực.</p></div><div class="card expert"><div class="avatar"><span class="ini">PA</span><span class="exp">10+ năm kinh nghiệm</span></div><h3>Phạm Ngọc Anh</h3><p class="role">Chuyên gia huấn luyện — Thủ tục thuế</p><p>Chứng chỉ hành nghề dịch vụ làm thủ tục về thuế (2022); tư vấn hệ thống tài chính – kế toán cho hơn 20 doanh nghiệp.</p></div></div>
+    <div class="card" style="margin-top:22px">
+      <h3>Lộ trình trở thành chuyên gia ACAC</h3>
+      <p style="margin:0"><b>Kế toán thực chiến</b> → <b>Huấn luyện Kế toán trưởng Bản lĩnh Tài năng</b> → <b>Đào tạo dịch vụ tư vấn, thuế, kế toán</b> → <b>Triển khai có giám sát</b> → <b>Chuyên gia ACAC</b></p>
+    </div>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="sec-head"><span class="tag">Mạng lưới văn phòng</span>
+      <h2>HỆ THỐNG MẠNG LƯỚI ACAC: 79 ĐƠN VỊ TRÊN TOÀN QUỐC</h2>
+      <p>Mục tiêu mạng lưới gồm <b>79 đơn vị</b>: 10 đơn vị tại Hà Nội + 10 đơn vị tại TP. Hồ Chí Minh + 59 đơn vị tại các tỉnh, thành khác. Phân theo miền: miền Bắc 34, miền Trung 19, miền Nam 26. Lộ trình triển khai: Đợt 1 — 10 đơn vị, Đợt 2 — 39 đơn vị, Đợt 3 — 30 đơn vị.</p></div>
+    <div class="stats" style="margin-top:0">
+      <div class="stat"><b>79</b><span>tổng số đơn vị trong mạng lưới mục tiêu</span></div>
+      <div class="stat"><b>34</b><span>đơn vị miền Bắc</span></div>
+      <div class="stat"><b>19</b><span>đơn vị miền Trung</span></div>
+      <div class="stat"><b>26</b><span>đơn vị miền Nam</span></div>
+      <div class="stat"><b>1</b><span>trụ sở đang hoạt động (Hà Nội)</span></div>
+    </div>
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card"><h3>Trụ sở chính — đang hoạt động</h3><p><b>ACAC Group — Hà Nội</b><br/>Tầng 9, Tòa nhà Zodiac, Số 1 Ngõ 19 Duy Tân, Phường Cầu Giấy, Hà Nội<br/>Hotline/Zalo: 0964 634 525 · Giờ làm việc: 8:30 – 18:00</p></div>
+      <div class="card"><h3>Đợt 1 — đang tìm đối tác (10 đơn vị)</h3><p>Hải Phòng · Hải Dương · Quảng Ninh · Bắc Ninh · Thanh Hóa · Nghệ An · Đà Nẵng · Bình Dương · Đồng Nai · Cần Thơ</p><p>Các đơn vị Đợt 1 hiện <b>đang tìm đối tác</b> triển khai tại địa phương. Pháp nhân đơn vị thành viên: <i>Công ty TNHH Dịch vụ Tư vấn và Đào tạo Tài chính – Kế toán ACAC [tên địa phương]</i>.</p><a href="#lien-he" class="btn small ghost">Trở thành đối tác</a></div>
+    </div>
+    <p class="note" style="margin-top:16px">Lưu ý: Danh sách đơn vị đang được rà soát lại sau đợt sáp nhập hành chính năm 2025 (Hải Dương sáp nhập về Hải Phòng, Bình Dương sáp nhập về TP. Hồ Chí Minh). Trên website chính thức chỉ hiển thị các văn phòng đã hoạt động; các đơn vị đang tìm đối tác nằm ở mục “Trở thành đối tác”.</p>
+    <h3 style="margin:30px 0 14px">6 sức mạnh của hệ thống ACAC</h3>
+    <div class="grid g3">
+      <div class="card"><h3>Thương hiệu thống nhất</h3><p>Một thương hiệu ACAC, một chuẩn nhận diện trên toàn hệ thống.</p></div>
+      <div class="card"><h3>Chuẩn chuyên môn</h3><p>Quy trình, biểu mẫu và tiêu chí nghiệm thu dùng chung cho mọi đơn vị.</p></div>
+      <div class="card"><h3>Đào tạo chuyên gia</h3><p>Chuyên gia tại các đơn vị được huấn luyện theo lộ trình chuẩn của ACAC.</p></div>
+      <div class="card"><h3>Công nghệ &amp; AI</h3><p>Nền tảng công nghệ và AI dùng chung, số hóa dịch vụ và đào tạo.</p></div>
+      <div class="card"><h3>Kiểm soát chất lượng</h3><p>Soát xét nhiều lớp và hậu kiểm định kỳ tại từng đơn vị thành viên.</p></div>
+      <div class="card"><h3>Chia sẻ nguồn lực</h3><p>Đơn vị thành viên được chia sẻ khách hàng, tri thức và đội ngũ hỗ trợ.</p></div>
+    </div>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Thông tin báo chí</span><h2>ACAC TRÊN BÁO CHÍ &amp; SỰ KIỆN NỔI BẬT</h2></div>
+    <div class="press">
+      <div class="press-item"><div class="src">Dân trí</div><div class="body"><h3>Ra mắt sách “Kế toán trưởng bản lĩnh tài năng”</h3><p class="date">13/08/2024 — Bài viết về lễ ra mắt cuốn sách của tác giả Hòa Lê.</p></div><a class="btn small" href="https://dantri.com.vn/print-20240813105517901.htm" target="_blank" rel="noopener">Đọc bài viết</a></div>
+      <div class="press-item"><div class="src">ArtTimes</div><div class="body"><h3>ACAC Academy “thắp lửa” cho hơn 1000 kế toán: Làm chủ AI – Nâng tầm vị thế</h3><p class="date">03/11/2025 — Sự kiện ngày 02/11/2025 với hơn 1.000 kế toán tham dự.</p></div><a class="btn small" href="https://arttimes.vn/thong-tin-doanh-nghiep/acac-academy-thap-lua-cho-hon-1000-ke-toan-lam-chu-ai-nang-tam-vi-the-c60a70489.html" target="_blank" rel="noopener">Đọc bài viết</a></div>
+      <div class="press-item"><div class="src">Fahasa</div><div class="body"><h3>Sách “Kế toán trưởng – Bản lĩnh và Tài năng” trong Top 11 sách Kế toán – Kiểm toán – Thuế nên đọc</h3><p class="date">Danh sách gợi ý đọc của Fahasa dành cho kế toán viên.</p></div><a class="btn small" href="https://www.fahasa.com/blog/top-11-sach-ke-toan-kiem-toan-thue-ma-ke-toan-vien-nao-cung-nen-doc/?srsltid=AfmBOopxdUnj73KzxqUAnTYOrrLQCQZ4FxS2BisIh1IgZjHWZ4fxYLJq" target="_blank" rel="noopener">Đọc bài viết</a></div>
+      <div class="press-item"><div class="src">Tiền Phong</div><div class="body"><h3>Lễ ra mắt thương hiệu ACAC Academy</h3><p class="date">Đang bổ sung link gốc.</p></div></div>
+      <div class="press-item"><div class="src">Tiền Phong</div><div class="body"><h3>Lễ ký kết hợp tác với Tập đoàn Vitech</h3><p class="date">Đang bổ sung link gốc.</p></div></div>
+      <div class="press-item"><div class="src">Doanh Nhân Sài Gòn</div><div class="body"><h3>Tài chính – kế toán: hệ tuần hoàn của doanh nghiệp</h3><p class="date">Đang bổ sung link gốc.</p></div></div>
+    </div>
+    <h3 style="margin:32px 0 14px">Dấu mốc sự kiện</h3>
+    <div class="timeline">
+      <div class="tl-item"><div class="yr">12/08/2023</div><div><h3>Tọa đàm “Kế toán trưởng với doanh nghiệp”</h3></div></div>
+      <div class="tl-item"><div class="yr">03/08/2024</div><div><h3>Ra mắt sách “Kế toán trưởng Bản lĩnh Tài năng”</h3></div></div>
+      <div class="tl-item"><div class="yr">02/11/2025</div><div><h3>Webinar “Kế toán làm chủ AI”</h3><p style="color:var(--muted);margin:0">Khoảng 800 người tham dự, đồng hành cùng MISA ASP.</p></div></div>
+      <div class="tl-item"><div class="yr">2026</div><div><h3>Đối tác truyền thông AI Marketing Summit 2026</h3><p style="color:var(--muted);margin:0">Cùng HBR Business School.</p></div></div>
+      <div class="tl-item"><div class="yr">2026</div><div><h3>Hội thảo “21 điểm nóng thường bị khai thác trên hồ sơ khai thuế”</h3><p style="color:var(--muted);margin:0">Đồng hành cùng MISA ASP.</p></div></div>
+    </div>
+  </div></section>
+
+  <section class="blk" id="lien-he"><div class="wrap">
+    <div class="sec-head"><span class="tag">Liên hệ ACAC</span><h2>LIÊN HỆ ACAC GROUP</h2></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Thông tin liên hệ</h3>
+        <ul class="plain">
+          <li><b>Đơn vị:</b> Công ty Cổ phần ACAC Academy — thương hiệu ACAC Group</li>
+          <li><b>Trụ sở:</b> Tầng 9, Tòa nhà Zodiac, Số 1 Ngõ 19 Duy Tân, Phường Cầu Giấy, Hà Nội</li>
+          <li><b>Hotline/Zalo:</b> <a href="tel:0964634525">0964 634 525</a> (khóa CEO: <a href="tel:0965049434">0965 049 434</a>)</li>
+          <li><b>Email:</b> <a href="mailto:hocvienacac@gmail.com">hocvienacac@gmail.com</a></li>
+          <li><b>Website:</b> acac.vn · Học trực tuyến: elearning.acac.vn</li>
+          <li><b>Giờ làm việc:</b> 8:30 – 18:00</li>
+        </ul>
+        <p style="margin:0">Người đại diện: bà <b>Hòa Lê</b> — Chủ tịch HĐQT kiêm Tổng Giám đốc.</p>
+      </div>
+      <div>
+        <form class="demo">
+          <span class="demo-note">Form demo — chưa nối backend. Khi lên website chính thức, thông tin sẽ được gửi về đội ngũ ACAC.</span>
+          <label>Họ và tên<input required name="name" placeholder="Nhập họ và tên" /></label>
+          <div class="frow">
+            <label>Số điện thoại / Zalo<input required name="phone" placeholder="Nhập số điện thoại" /></label>
+            <label>Email<input type="email" name="email" placeholder="Nhập email" /></label>
+          </div>
+          <label>Nội dung cần tư vấn<textarea name="msg" placeholder="Anh/chị đang quan tâm dịch vụ hay khóa học nào?"></textarea></label>
+          <button class="btn" type="submit">Gửi liên hệ</button>
+        </form>
+        <div class="form-ok">Đã ghi nhận thông tin. Cảm ơn anh/chị — đội ngũ ACAC sẽ liên hệ lại trong giờ làm việc (8:30 – 18:00).</div>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ================= TRANG 2: DỊCH VỤ KẾ TOÁN ================= -->
+<div class="page" id="dich-vu">
+  <div class="hero"><div class="wrap">
+    <p class="slogan">Dịch vụ kế toán</p>
+    <h1>DỊCH VỤ KẾ TOÁN BẮT ĐẦU TỪ NỖI ĐAU THẬT CỦA DOANH NGHIỆP</h1>
+    <p class="lead">Doanh nghiệp của anh/chị đang gặp vấn đề nào dưới đây? Mỗi nỗi đau có một gói giải pháp tương ứng — bấm vào từng gói để xem chi tiết phạm vi, kết quả nhận được và chuyên gia phụ trách.</p>
+  </div></div>
+
+  <section class="blk"><div class="wrap">
+    <div class="sec-head"><span class="tag">Vấn đề – Nỗi đau</span><h2>6 NỖI ĐAU TÀI CHÍNH – KẾ TOÁN PHỔ BIẾN NHẤT</h2></div>
+    <div class="grid g3">
+      <div class="card"><h3>Sổ sách rối, số liệu không tin được</h3><p>Số liệu giữa các bộ phận vênh nhau, cuối tháng mới biết lỗ lãi, CEO không dám ra quyết định dựa trên báo cáo kế toán.</p></div>
+      <div class="card"><h3>Rủi ro thuế tích tụ nhiều năm</h3><p>Chứng từ thiếu, chi phí không hợp lệ, kê khai theo thói quen — chỉ đến khi cơ quan thuế kiểm tra mới biết mức độ rủi ro.</p></div>
+      <div class="card"><h3>Kế toán làm được việc nhưng không có hệ thống</h3><p>Mọi thứ phụ thuộc vào một người; người đó nghỉ là bộ máy tài chính đứng lại, không ai bàn giao được.</p></div>
+      <div class="card"><h3>CEO không đọc được bức tranh tài chính</h3><p>Báo cáo nộp lên chỉ là con số kế toán, không trả lời được: tiền đang ở đâu, mảng nào đang lỗ, dòng tiền tháng tới ra sao.</p></div>
+      <div class="card"><h3>Chi phí kế toán thuê ngoài không tương xứng</h3><p>Trả phí hàng tháng nhưng chỉ nhận được tờ khai đúng hạn — không có cảnh báo rủi ro, không có tư vấn cải thiện.</p></div>
+      <div class="card"><h3>Làm thủ công, chậm và dễ sai</h3><p>Nhập liệu tay, đối chiếu bằng Excel, cuối tháng tăng ca — trong khi AI và công nghệ đã làm thay được phần lớn việc lặp lại.</p></div>
+    </div>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Giải pháp</span><h2>8 GÓI DỊCH VỤ KẾ TOÁN CỦA ACAC</h2><p>Bấm vào từng gói để mở trang chi tiết: nỗi đau gói giải quyết, phạm vi triển khai, kết quả doanh nghiệp nhận được, thời gian, hình thức và chuyên gia phụ trách. Phí dịch vụ được báo giá theo quy mô và hiện trạng của từng doanh nghiệp sau buổi chẩn đoán.</p></div>
+    <div class="grid g2" id="service-grid"><div class="card"><span class="chip">Gói 1</span><h3>Xây dựng hệ thống Tài chính – Kế toán – Thuế</h3><p>Dựng lại toàn bộ hệ thống tài chính – kế toán – thuế cho doanh nghiệp: bộ máy, quy chế, quy trình, biểu mẫu và báo cáo. ACAC chỉ bàn giao khi hệ thống tự vận hành được mà không cần ACAC đứng cạnh.</p><p style="margin:0"><b>Thời gian:</b> 3 – 6 tháng · <b>Chuyên gia:</b> Hòa Lê</p><p class="more" style="margin-top:10px"><a href="#goi-1">Xem chi tiết gói →</a></p></div><div class="card"><span class="chip">Gói 2</span><h3>Tư vấn &amp; Coaching hệ thống TCKT cho CEO</h3><p>Đồng hành trực tiếp cùng CEO trên chính số liệu của doanh nghiệp: đọc hiểu bức tranh tài chính, dựng kế hoạch và kiểm soát hệ thống TCKT như một giám đốc tài chính thực thụ.</p><p style="margin:0"><b>Thời gian:</b> Coaching 3 – 6 tháng · <b>Chuyên gia:</b> Hòa Lê</p><p class="more" style="margin-top:10px"><a href="#goi-2">Xem chi tiết gói →</a></p></div><div class="card"><span class="chip">Gói 3</span><h3>Kế toán – Thuế trọn gói</h3><p>ACAC đảm nhiệm toàn bộ công tác kế toán – thuế hàng tháng cho doanh nghiệp: ghi sổ, kê khai, báo cáo đúng hạn và có cảnh báo rủi ro — bao gồm cả hộ kinh doanh và doanh nghiệp thương mại điện tử theo Nghị định 68/2026/NĐ-CP.</p><p style="margin:0"><b>Thời gian:</b> Hợp đồng theo năm · <b>Chuyên gia:</b> Phạm Ngọc Anh</p><p class="more" style="margin-top:10px"><a href="#goi-3">Xem chi tiết gói →</a></p></div><div class="card"><span class="chip">Gói 4</span><h3>Kế toán trưởng đồng hành: Thuế &amp; Quản trị</h3><p>Một kế toán trưởng giàu kinh nghiệm của ACAC đồng hành cùng doanh nghiệp trong 6 – 12 tháng với 3 phạm vi lựa chọn: thuế, quản trị, hoặc toàn diện cả hai.</p><p style="margin:0"><b>Thời gian:</b> 6 – 12 tháng, gia hạn theo năm · <b>Chuyên gia:</b> Hòa Lê</p><p class="more" style="margin-top:10px"><a href="#goi-4">Xem chi tiết gói →</a></p></div><div class="card"><span class="chip">Gói 5</span><h3>Rà soát số liệu, sổ sách &amp; Báo cáo tài chính</h3><p>Soát xét độc lập toàn bộ số liệu, sổ sách và báo cáo tài chính theo con mắt kiểm toán viên: phát hiện sai lệch, chênh lệch và điểm yếu hệ thống trước khi chúng thành rủi ro.</p><p style="margin:0"><b>Thời gian:</b> 2 – 4 tuần mỗi kỳ · <b>Chuyên gia:</b> Đỗ Thanh Sơn</p><p class="more" style="margin-top:10px"><a href="#goi-5">Xem chi tiết gói →</a></p></div><div class="card"><span class="chip">Gói 6</span><h3>Rà soát rủi ro thuế, hỗ trợ quyết toán &amp; giải trình</h3><p>Đánh giá rủi ro thuế toàn diện, chuẩn bị hồ sơ quyết toán và đồng hành giải trình với cơ quan thuế — để doanh nghiệp bước vào kỳ quyết toán với thế chủ động.</p><p style="margin:0"><b>Thời gian:</b> 2 – 6 tuần · <b>Chuyên gia:</b> Bùi Thị Thu Hướng</p><p class="more" style="margin-top:10px"><a href="#goi-6">Xem chi tiết gói →</a></p></div><div class="card"><span class="chip">Gói 7</span><h3>Báo cáo quản trị, Dashboard &amp; CFO đồng hành</h3><p>Xây hệ thống báo cáo quản trị và dashboard tài chính để CEO nhìn thấy bức tranh doanh nghiệp theo thời gian thực, kèm dịch vụ CFO đồng hành phân tích và tư vấn định kỳ.</p><p style="margin:0"><b>Thời gian:</b> 1 – 3 tháng thiết lập · <b>Chuyên gia:</b> Hòa Lê</p><p class="more" style="margin-top:10px"><a href="#goi-7">Xem chi tiết gói →</a></p></div><div class="card"><span class="chip">Gói 8</span><h3>Ứng dụng AI &amp; Chuyển đổi số TCKT</h3><p>Đưa AI vào phòng tài chính – kế toán một cách có kiểm soát: trợ lý AI riêng cho doanh nghiệp, 130+ prompt mẫu và 4 workflow chuẩn cho các nghiệp vụ lặp lại nhiều nhất.</p><p style="margin:0"><b>Thời gian:</b> 4 – 12 tuần · <b>Chuyên gia:</b> Hòa Lê</p><p class="more" style="margin-top:10px"><a href="#goi-8">Xem chi tiết gói →</a></p></div></div>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="sec-head"><span class="tag">Quy trình triển khai</span><h2>QUY TRÌNH LÀM VIỆC VỚI DOANH NGHIỆP — 6 BƯỚC</h2></div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Tiếp nhận &amp; Chẩn đoán</h3><p>Buổi khám 1:1 với doanh nghiệp; khảo sát chứng từ, quy trình, nhân sự và rủi ro thuế để xác định đúng vấn đề thật.</p></div>
+      <div class="step"><span class="n">2</span><h3>Đề xuất &amp; Cam kết</h3><p>Thống nhất phạm vi, lộ trình, tiêu chí nghiệm thu và mức phí — cam kết bằng văn bản trước khi triển khai.</p></div>
+      <div class="step"><span class="n">3</span><h3>Xây dựng &amp; Chuẩn hóa</h3><p>Dựng bộ máy, quy chế, quy trình, biểu mẫu và hệ thống báo cáo theo chuẩn ACAC, áp trên số liệu thật của doanh nghiệp.</p></div>
+      <div class="step"><span class="n">4</span><h3>Triển khai &amp; Huấn luyện</h3><p>Chạy thật trên số liệu doanh nghiệp, huấn luyện đội kế toán tại chỗ và coaching CEO đọc – dùng số liệu.</p></div>
+      <div class="step"><span class="n">5</span><h3>Kiểm soát &amp; Báo cáo</h3><p>Soát xét 3 lớp, biên bản sau mỗi buổi làm việc, báo cáo tiến độ định kỳ để CEO nắm được tình hình bất cứ lúc nào.</p></div>
+      <div class="step"><span class="n">6</span><h3>Nghiệm thu &amp; Duy trì</h3><p>Nghiệm thu theo đúng tiêu chí đã ký, bàn giao toàn bộ hệ thống và hậu kiểm tại các mốc 30 – 60 – 90 ngày.</p></div>
+    </div>
+    <h3 style="margin:30px 0 14px">5 nguyên tắc chất lượng trong mọi gói dịch vụ</h3>
+    <div>
+      <span class="chip">Số liệu thật</span><span class="chip">CEO cùng tham gia</span><span class="chip">Một đầu mối phụ trách</span><span class="chip">Kiểm soát 3 lớp</span><span class="chip">Tuân thủ &amp; bảo mật</span>
+    </div>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Khác biệt của ACAC</span><h2>6 CAM KẾT — LÝ DO DOANH NGHIỆP CHỌN ACAC</h2></div>
+    <div class="grid g3">
+      <div class="card"><h3>Kết quả đo lường được</h3><p>Mọi gói đều có tiêu chí nghiệm thu rõ ràng, ký từ đầu — không làm theo cảm tính.</p></div>
+      <div class="card"><h3>Đồng hành đến cùng</h3><p>ACAC ở lại cho đến khi hệ thống tự vận hành được, không bàn giao nửa vời rồi rút.</p></div>
+      <div class="card"><h3>Bảo mật tuyệt đối</h3><p>Số liệu tài chính của doanh nghiệp được bảo mật theo cam kết trong hợp đồng.</p></div>
+      <div class="card"><h3>Đúng hạn, minh bạch</h3><p>Tiến độ, biên bản và báo cáo rõ ràng sau từng buổi, từng kỳ.</p></div>
+      <div class="card"><h3>Tuân thủ pháp luật</h3><p>Mọi giải pháp đều đặt trong khuôn khổ pháp luật thuế – kế toán hiện hành.</p></div>
+      <div class="card"><h3>Hợp tác lâu dài</h3><p>ACAC hướng tới quan hệ đồng hành nhiều năm, không phải một lần giao dịch.</p></div>
+    </div>
+    <h3 style="margin:34px 0 16px">Chuyên gia phụ trách triển khai</h3>
+    <div class="grid g3" id="service-experts"><div class="card"><h3>Hòa Lê</h3><p class="role" style="color:var(--red);font-weight:700;font-size:.9rem">Nhà sáng lập — Chủ tịch HĐQT kiêm Tổng Giám đốc</p><p>Phụ trách triển khai: hệ thống TCKT, coaching CEO</p></div><div class="card"><h3>Đỗ Thanh Sơn</h3><p class="role" style="color:var(--red);font-weight:700;font-size:.9rem">Giám đốc Nghiên cứu &amp; Phát triển sản phẩm</p><p>Phụ trách triển khai: rà soát số liệu, kiểm toán, BCTC</p></div><div class="card"><h3>Đào Quang Dũng</h3><p class="role" style="color:var(--red);font-weight:700;font-size:.9rem">Chuyên gia tư vấn — Kế toán trưởng</p><p>Phụ trách triển khai: setup quy trình, kế hoạch thuế, giá thành</p></div><div class="card"><h3>Bùi Thị Thu Hướng</h3><p class="role" style="color:var(--red);font-weight:700;font-size:.9rem">Chuyên gia tư vấn kế toán – thuế</p><p>Phụ trách triển khai: quyết toán, hoàn thuế, giá thành sản xuất</p></div><div class="card"><h3>Phạm Ngọc Anh</h3><p class="role" style="color:var(--red);font-weight:700;font-size:.9rem">Chuyên gia huấn luyện — Thủ tục thuế</p><p>Phụ trách triển khai: thủ tục thuế, kê khai, quản lý phòng kế toán</p></div></div>
+  </div></section>
+
+  <section class="blk" id="nhan-bao-gia"><div class="wrap">
+    <div class="sec-head"><span class="tag">Nhận báo giá</span><h2>NHẬN BÁO GIÁ DỊCH VỤ KẾ TOÁN</h2><p>Để lại thông tin, ACAC sẽ liên hệ để chẩn đoán hiện trạng và báo giá đúng theo quy mô doanh nghiệp của anh/chị.</p></div>
+    <form class="demo">
+      <span class="demo-note">Form demo — chưa nối backend. Khi lên website chính thức, thông tin sẽ được gửi về đội ngũ ACAC.</span>
+      <div class="frow">
+        <label>Họ và tên<input required name="name" placeholder="Nhập họ và tên" /></label>
+        <label>Số điện thoại / Zalo<input required name="phone" placeholder="Nhập số điện thoại" /></label>
+      </div>
+      <div class="frow">
+        <label>Email<input type="email" name="email" placeholder="Nhập email" /></label>
+        <label>Loại hình doanh nghiệp
+          <select name="type"><option>Công ty TNHH</option><option>Công ty cổ phần</option><option>Hộ kinh doanh</option><option>Doanh nghiệp thương mại điện tử</option><option>Loại hình khác</option></select></label>
+      </div>
+      <label>Gói dịch vụ quan tâm
+        <select name="pack" id="quote-pack"><option value="1">Gói 1: Xây dựng hệ thống Tài chính – Kế toán – Thuế</option><option value="2">Gói 2: Tư vấn &amp; Coaching hệ thống TCKT cho CEO</option><option value="3">Gói 3: Kế toán – Thuế trọn gói</option><option value="4">Gói 4: Kế toán trưởng đồng hành: Thuế &amp; Quản trị</option><option value="5">Gói 5: Rà soát số liệu, sổ sách &amp; Báo cáo tài chính</option><option value="6">Gói 6: Rà soát rủi ro thuế, hỗ trợ quyết toán &amp; giải trình</option><option value="7">Gói 7: Báo cáo quản trị, Dashboard &amp; CFO đồng hành</option><option value="8">Gói 8: Ứng dụng AI &amp; Chuyển đổi số TCKT</option><option value="0">Chưa rõ — cần ACAC tư vấn chọn gói</option></select></label>
+      <label>Nội dung cần tư vấn<textarea name="msg" placeholder="Mô tả ngắn hiện trạng kế toán – thuế của doanh nghiệp"></textarea></label>
+      <button class="btn" type="submit">Gửi yêu cầu báo giá</button>
+    </form>
+    <div class="form-ok">Đã ghi nhận yêu cầu báo giá. Đội ngũ ACAC sẽ liên hệ lại để hẹn buổi chẩn đoán 1:1 trước khi báo giá chi tiết.</div>
+  </div></section>
+</div>
+
+<!-- ================= TRANG 3: KHÓA HỌC KẾ TOÁN ================= -->
+<div class="page" id="khoa-hoc">
+  <div class="hero"><div class="wrap">
+    <p class="slogan">Khóa học dành cho kế toán</p>
+    <h1>TỪ KẾ TOÁN VIÊN ĐẾN KẾ TOÁN TRƯỞNG BẢN LĨNH</h1>
+    <p class="lead">4 chương trình huấn luyện theo đúng lộ trình nghề nghiệp: vững nghiệp vụ tổng hợp → bước lên vị trí kế toán trưởng → làm chủ AI để nâng tầm vị thế. Bấm vào từng khóa để xem dành cho ai, chương trình học, cam kết đầu ra và học phí niêm yết.</p>
+  </div></div>
+
+  <section class="blk"><div class="wrap">
+    <div class="sec-head"><span class="tag">Các khóa học</span><h2>4 KHÓA HỌC DÀNH CHO NGƯỜI LÀM NGHỀ KẾ TOÁN</h2></div>
+    <div class="grid g2" id="course-grid"><div class="card"><h3>Kế toán trưởng Bản lĩnh Tài năng</h3><p>Chương trình huấn luyện toàn diện để kế toán bước lên vị trí kế toán trưởng: vững chuyên môn, có hệ thống và đủ bản lĩnh dẫn dắt tài chính doanh nghiệp.</p><p style="margin:0 0 6px"><b>8 chương · 130+ bài giảng</b> · 3 – 6 tháng</p><p class="price" style="margin:0">12.000.000đ <small>/ học viên</small></p><p class="more" style="margin-top:10px"><a href="#khoa-1">Xem chi tiết khóa học →</a></p></div><div class="card"><h3>Kế toán trưởng Bản lĩnh Tài năng tích hợp AI</h3><p>Phiên bản tích hợp của chương trình Kế toán trưởng: toàn bộ nội dung KTT cộng thêm 8 chương ứng dụng AI chuyên sâu trong tài chính – kế toán – thuế.</p><p style="margin:0 0 6px"><b>16 chương (8 KTT + 8 AI) · 170+ video</b> · 24 tuần</p><p class="price" style="margin:0">14.000.000đ <small>/ học viên</small></p><p class="more" style="margin-top:10px"><a href="#khoa-2">Xem chi tiết khóa học →</a></p></div><div class="card"><h3>Kế toán tổng hợp chuyên nghiệp</h3><p>Khóa nền tảng cho kế toán viên: hạch toán vững trên cả 4 loại hình doanh nghiệp, do chuyên gia kiểm toán Đỗ Thanh Sơn trực tiếp giảng dạy.</p><p style="margin:0 0 6px"><b>9 chương · 60+ video</b> · 16 tuần</p><p class="price" style="margin:0">6.000.000đ <small>/ học viên</small></p><p class="more" style="margin-top:10px"><a href="#khoa-3">Xem chi tiết khóa học →</a></p></div><div class="card"><h3>Ứng dụng AI chuyên sâu trong TCKT</h3><p>Chương trình giúp kế toán làm chủ AI trong công việc hàng ngày: xử lý chứng từ, đối chiếu, lập báo cáo nhanh hơn nhiều lần mà vẫn kiểm soát được chất lượng.</p><p style="margin:0 0 6px"><b>7 + 1 chương · 130+ prompt</b> · 12 tuần đồng hành</p><p class="price" style="margin:0">5.000.000đ <small>/ học viên</small></p><p class="more" style="margin-top:10px"><a href="#khoa-4">Xem chi tiết khóa học →</a></p></div></div>
+    <p class="note" style="margin-top:14px">Học phí trên là giá niêm yết. Vui lòng liên hệ hotline 0964 634 525 để nhận ưu đãi hiện hành tại thời điểm đăng ký.</p>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Phương pháp huấn luyện</span><h2>PHƯƠNG PHÁP 4K — HỌC ĐỂ LÀM ĐƯỢC</h2></div>
+    <div class="grid g4">
+      <div class="card"><h3>Kiến thức</h3><p>Nền tảng chuẩn mực, cập nhật chính sách mới nhất.</p></div>
+      <div class="card"><h3>Kỹ năng</h3><p>Thực hành trực tiếp trên chứng từ, số liệu và tình huống thật.</p></div>
+      <div class="card"><h3>Kèm cặp</h3><p>Chuyên gia đồng hành, chữa bài và giải đáp trong suốt khóa.</p></div>
+      <div class="card"><h3>Kết nối</h3><p>Cộng đồng nghề nghiệp và cơ hội việc làm qua ACAC Kết nối sự nghiệp.</p></div>
+    </div>
+    <h3 style="margin:30px 0 14px">Quy trình học tại ACAC</h3>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Học thực hành</h3><p>Học đến đâu, thực hành ngay trên dữ liệu và biểu mẫu thật đến đó.</p></div>
+      <div class="step"><span class="n">2</span><h3>Nộp bài</h3><p>Bài tập sau từng chương, nộp đúng tiến độ để giữ nhịp học.</p></div>
+      <div class="step"><span class="n">3</span><h3>Chữa bài</h3><p>Chuyên gia chữa chi tiết, chỉ rõ lỗi và cách làm đúng chuẩn.</p></div>
+      <div class="step"><span class="n">4</span><h3>Ứng dụng</h3><p>Đưa ngay vào công việc tại doanh nghiệp đang làm.</p></div>
+    </div>
+    <h3 style="margin:30px 0 14px">5 hình thức học linh hoạt</h3>
+    <div>
+      <span class="chip">Hội thảo online miễn phí</span><span class="chip">E-learning tại elearning.acac.vn</span><span class="chip">Coaching 1:1</span><span class="chip">Đào tạo in-house tại doanh nghiệp</span><span class="chip">Club cộng đồng học viên</span>
+    </div>
+  </div></section>
+</div>
+
+<!-- ================= TRANG 4: KHÓA HỌC CHỦ DOANH NGHIỆP ================= -->
+<div class="page" id="chu-dn">
+  <div class="hero"><div class="wrap">
+    <p class="slogan">Khóa học dành cho chủ doanh nghiệp</p>
+    <h1>CEO HIỂU SỐ — DOANH NGHIỆP VỮNG</h1>
+    <p class="lead">Chương trình dành riêng cho chủ doanh nghiệp và CEO: đọc hiểu báo cáo tài chính, quản trị dòng tiền và thuế chủ động, xây bộ máy tài chính – kế toán tinh gọn. Tư vấn khóa CEO: hotline <a href="tel:0965049434"><b>0965 049 434</b></a>.</p>
+  </div></div>
+
+  <section class="blk"><div class="wrap">
+    <div class="sec-head"><span class="tag">Chương trình cho CEO</span><h2>3 HÌNH THỨC ĐỒNG HÀNH CÙNG CHỦ DOANH NGHIỆP</h2></div>
+    <div class="grid g3" id="ceo-grid"><div class="card"><h3>Quản trị Tài chính – Kế toán – Thuế dành cho CEO</h3><p>Chương trình quản trị TCKT trọn gói cho chủ doanh nghiệp: 6 chuyên đề cốt lõi, bộ 50 dashboard &amp; biểu mẫu mang về dùng ngay, kèm buổi khám bệnh doanh nghiệp 1:1 và buổi coaching chuyên sâu.</p><p style="margin:0"><b>Thời lượng:</b> 2 tháng đồng hành</p><p class="more" style="margin-top:10px"><a href="#chuong-trinh-ceo-1">Xem chi tiết chương trình →</a></p></div><div class="card"><h3>Coaching CEO 1:1 &amp; Tư vấn theo vụ việc</h3><p>Chuyên gia ACAC ngồi cùng CEO trên chính số liệu của doanh nghiệp: mỗi buổi 2 giờ, xử lý từng vấn đề tài chính – kế toán – thuế cụ thể, có báo cáo sau mỗi buổi trong 3 ngày.</p><p style="margin:0"><b>Thời lượng:</b> Coaching 3 – 6 tháng</p><p class="more" style="margin-top:10px"><a href="#chuong-trinh-ceo-2">Xem chi tiết chương trình →</a></p></div><div class="card"><h3>Đào tạo in-house theo yêu cầu doanh nghiệp</h3><p>ACAC thiết kế chương trình đào tạo riêng cho đội ngũ tài chính – kế toán và ban lãnh đạo của từng doanh nghiệp, bám sát ngành nghề, quy mô và vấn đề thật đang gặp.</p><p style="margin:0"><b>Thời lượng:</b> Theo nhu cầu doanh nghiệp</p><p class="more" style="margin-top:10px"><a href="#chuong-trinh-ceo-3">Xem chi tiết chương trình →</a></p></div></div>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Nội dung cốt lõi</span><h2>6 CHUYÊN ĐỀ QUẢN TRỊ TÀI CHÍNH – KẾ TOÁN CHO CEO</h2></div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Mô hình kinh doanh</h3><p>Hiểu cách doanh nghiệp tạo ra tiền và đâu là điểm nghẽn tài chính.</p></div>
+      <div class="step"><span class="n">2</span><h3>Kế hoạch kinh doanh</h3><p>Biến mục tiêu kinh doanh thành kế hoạch tài chính đo được.</p></div>
+      <div class="step"><span class="n">3</span><h3>Chiến lược tài chính &amp; dòng tiền</h3><p>Chủ động dòng tiền, không để doanh nghiệp “lãi trên giấy, thiếu tiền mặt”.</p></div>
+      <div class="step"><span class="n">4</span><h3>Đọc hiểu báo cáo tài chính</h3><p>Đọc BCTC như một công cụ ra quyết định, không phải thủ tục nộp thuế.</p></div>
+      <div class="step"><span class="n">5</span><h3>Xây bộ máy TCKT tinh gọn</h3><p>Tổ chức phòng tài chính – kế toán vừa đủ, đúng người, có hệ thống.</p></div>
+      <div class="step"><span class="n">6</span><h3>Quản trị thuế chủ động</h3><p>Kế hoạch thuế từ đầu năm, kiểm soát rủi ro thay vì xử lý khi bị kiểm tra.</p></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ================= TRANG 5: DỊCH VỤ KHÁC ================= -->
+<div class="page" id="dich-vu-khac">
+  <div class="hero"><div class="wrap">
+    <p class="slogan">Dịch vụ khác</p>
+    <h1>SÁCH, TRI THỨC VÀ CÁC DỊCH VỤ HỖ TRỢ KHÁC CỦA ACAC</h1>
+    <p class="lead">Bên cạnh dịch vụ kế toán và các khóa học, ACAC còn xuất bản sách chuyên môn, tổ chức hội thảo miễn phí, vận hành nền tảng e-learning và cộng đồng nghề nghiệp cho người làm tài chính – kế toán – thuế.</p>
+  </div></div>
+
+  <section class="blk"><div class="wrap">
+    <div class="grid g2">
+      <div class="card">
+        <span class="tag" style="display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:12px">Sách chuyên môn</span>
+        <h2 style="font-size:1.5rem">KẾ TOÁN TRƯỞNG — BẢN LĨNH TÀI NĂNG</h2>
+        <p>Tác giả: <b>Hòa Lê</b>. Cuốn sách đúc kết hành trình và phương pháp để một kế toán bước lên vị trí kế toán trưởng: gồm <b>8 phần nội dung</b>, đã có <b>hơn 500 độc giả</b> sở hữu. Sách từng được Dân trí giới thiệu trong lễ ra mắt 08/2024 và nằm trong Top 11 sách Kế toán – Kiểm toán – Thuế nên đọc của Fahasa.</p>
+        <p class="price">395.000đ <small>· Giá niêm yết 699.000đ</small></p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+          <a class="btn" href="https://ketoantruong.acac.vn/sachkttacac" target="_blank" rel="noopener">Đặt mua sách</a>
+          <a class="btn ghost" href="tel:0964634525">Hotline: 0964 634 525</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="tag" style="display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:12px">Đang hoàn thiện</span>
+        <h2 style="font-size:1.5rem">THÀNH LẬP &amp; THAY ĐỔI THÔNG TIN DOANH NGHIỆP</h2>
+        <p>Dịch vụ hỗ trợ thành lập doanh nghiệp mới và thay đổi thông tin đăng ký doanh nghiệp (tên, địa chỉ, ngành nghề, người đại diện…) cho khách hàng của ACAC.</p>
+        <p><span class="tag-warn">Dịch vụ đang hoàn thiện phạm vi — cần ACAC xác nhận trước khi công bố</span></p>
+        <p>Trong thời gian chờ công bố phạm vi chính thức, doanh nghiệp có nhu cầu vui lòng liên hệ trực tiếp hotline <a href="tel:0964634525"><b>0964 634 525</b></a> để được tư vấn.</p>
+      </div>
+    </div>
+
+    <h2 style="margin:44px 0 18px;font-size:1.5rem">CÁC DỊCH VỤ &amp; NỀN TẢNG HỖ TRỢ KHÁC</h2>
+    <div class="grid g3">
+      <div class="card"><h3>Đào tạo in-house</h3><p>Thiết kế chương trình đào tạo tài chính – kế toán – thuế riêng theo nhu cầu và số liệu thật của từng doanh nghiệp.</p><a href="#chu-dn" class="btn small">Xem đào tạo cho doanh nghiệp</a></div>
+      <div class="card"><h3>Hội thảo chuyên môn online — miễn phí</h3><p>Chuỗi hội thảo chuyên sâu về thuế, kế toán và AI, đồng hành cùng các đối tác công nghệ như MISA ASP và FAST.</p><a href="#thu-vien" class="btn small">Xem chủ đề hội thảo</a></div>
+      <div class="card"><h3>Coaching 1:1</h3><p>Kèm cặp riêng cho CEO và kế toán trưởng trên dữ liệu thật, theo lộ trình và mục tiêu cá nhân.</p><a href="#chu-dn" class="btn small">Xem coaching CEO</a></div>
+      <div class="card"><h3>Nền tảng e-learning</h3><p>Học trực tuyến mọi lúc tại <b>elearning.acac.vn</b> — bài giảng video, biểu mẫu và tài liệu đi kèm khóa học.</p></div>
+      <div class="card"><h3>Cộng đồng kế toán thực chiến</h3><p>Cộng đồng hơn <b>20.000 thành viên</b> — nơi chia sẻ nghiệp vụ, cập nhật chính sách và giải đáp tình huống thực tế.</p></div>
+      <div class="card"><h3>ACAC Kết nối sự nghiệp</h3><p>Kết nối học viên ACAC với cơ hội việc làm kế toán – kế toán trưởng tại các doanh nghiệp trong mạng lưới khách hàng.</p></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ================= TRANG 6: THƯ VIỆN KIẾN THỨC ================= -->
+<div class="page" id="thu-vien">
+  <div class="hero"><div class="wrap">
+    <p class="slogan">Thư viện kiến thức</p>
+    <h1>KIẾN THỨC THỰC CHIẾN VỀ THUẾ — KẾ TOÁN — AI</h1>
+    <p class="lead">Các chủ đề webinar, hội thảo và bài viết chuyên sâu do ACAC tổ chức cùng các đối tác công nghệ kế toán. Chọn chủ đề để được tư vấn tài liệu và lịch tổ chức gần nhất qua hotline 0964 634 525.</p>
+  </div></div>
+  <section class="blk"><div class="wrap">
+    <div class="grid g3" id="library-grid"><div class="card"><span class="chip">Hội thảo chuyên môn</span><h3>21 điểm nóng thường bị khai thác trên hồ sơ khai thuế</h3><p>Đồng hành cùng MISA ASP.</p><p style="margin:0">Nhận tài liệu &amp; lịch tổ chức: <a href="tel:0964634525"><b>0964 634 525</b></a></p></div><div class="card"><span class="chip">Hội thảo / Webinar</span><h3>Giải mã rủi ro thuế 2026 — từ điểm mù đến kiểm soát</h3><p>Chủ đề chuyên môn do đội ngũ chuyên gia ACAC biên soạn và trình bày.</p><p style="margin:0">Nhận tài liệu &amp; lịch tổ chức: <a href="tel:0964634525"><b>0964 634 525</b></a></p></div><div class="card"><span class="chip">Webinar</span><h3>Kế toán làm chủ AI — 5 bước làm chủ AI</h3><p>Đồng hành cùng MISA ASP.</p><p style="margin:0">Nhận tài liệu &amp; lịch tổ chức: <a href="tel:0964634525"><b>0964 634 525</b></a></p></div><div class="card"><span class="chip">Bài viết chuyên sâu</span><h3>Kế hoạch thuế làm từ đầu năm</h3><p>Theo Thông tư 99/2025/TT-BTC.</p><p style="margin:0">Nhận tài liệu &amp; lịch tổ chức: <a href="tel:0964634525"><b>0964 634 525</b></a></p></div><div class="card"><span class="chip">Bài viết / Hướng dẫn</span><h3>Hộ kinh doanh &amp; thương mại điện tử khai thuế theo Nghị định 68/2026/NĐ-CP</h3><p>Chủ đề chuyên môn do đội ngũ chuyên gia ACAC biên soạn và trình bày.</p><p style="margin:0">Nhận tài liệu &amp; lịch tổ chức: <a href="tel:0964634525"><b>0964 634 525</b></a></p></div><div class="card"><span class="chip">Bài viết chuyên sâu</span><h3>Đọc hiểu báo cáo tài chính để ra quyết định</h3><p>Chủ đề chuyên môn do đội ngũ chuyên gia ACAC biên soạn và trình bày.</p><p style="margin:0">Nhận tài liệu &amp; lịch tổ chức: <a href="tel:0964634525"><b>0964 634 525</b></a></p></div></div>
+  </div></section>
+</div>
+
+<!-- ================= TRANG 7: CẢM NHẬN KHÁCH HÀNG ================= -->
+<div class="page" id="cam-nhan">
+  <div class="hero"><div class="wrap">
+    <p class="slogan">Cảm nhận khách hàng</p>
+    <h1>DOANH NGHIỆP VÀ HỌC VIÊN NÓI GÌ VỀ ACAC</h1>
+    <p class="lead">Những ghi nhận thực tế từ doanh nghiệp dùng dịch vụ và học viên các chương trình huấn luyện của ACAC.</p>
+  </div></div>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Video cảm nhận</span><h2>VIDEO CẢM NHẬN TỪ HỌC VIÊN &amp; KHÁCH HÀNG</h2><p>Video thật sẽ được ACAC nhúng tại các vị trí này khi lên website chính thức.</p></div>
+    <div class="grid g3">
+      <div class="card"><div class="vthumb" role="img" aria-label="Video cảm nhận của Phạm Lan Anh"><span class="play">▶</span></div><h3>Phạm Lan Anh</h3><p>Học viên khóa K27 — Kế toán trưởng Bản lĩnh Tài năng.</p></div>
+      <div class="card"><div class="vthumb" role="img" aria-label="Video cảm nhận của Võ Thị Quỳnh Nhi"><span class="play">▶</span></div><h3>Võ Thị Quỳnh Nhi</h3><p>Học viên khóa K18 — Kế toán trưởng Bản lĩnh Tài năng.</p></div>
+      <div class="card"><div class="vthumb" role="img" aria-label="Video cảm nhận của Cao Huyền Thương"><span class="play">▶</span></div><h3>Cao Huyền Thương</h3><p>Học viên khóa K30 — Kế toán trưởng Bản lĩnh Tài năng.</p></div>
+      <div class="card"><div class="vthumb" role="img" aria-label="Video cảm nhận của Nguyễn Hà My"><span class="play">▶</span></div><h3>Nguyễn Hà My</h3><p>Học viên khóa K19 — Kế toán trưởng Bản lĩnh Tài năng.</p></div>
+      <div class="card"><div class="vthumb" role="img" aria-label="Video cảm nhận của Nhật Hằng"><span class="play">▶</span></div><h3>Nhật Hằng</h3><p>Học viên khóa K5 — Kế toán trưởng Bản lĩnh Tài năng.</p></div>
+      <div class="card"><div class="vthumb" role="img" aria-label="Video cảm nhận của chủ doanh nghiệp Gà Vàng"><span class="play">▶</span></div><h3>Chủ doanh nghiệp Gà Vàng</h3><p>Khách hàng dịch vụ tài chính – kế toán — Công ty TNHH Gà Vàng, Bình Dương.</p></div>
+    </div>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="sec-head"><span class="tag">Khách hàng dịch vụ</span><h2>DOANH NGHIỆP ĐÃ ĐỒNG HÀNH CÙNG ACAC</h2></div>
+    <div class="grid g3" id="testi-service"><div class="card testi"><p class="who">Chủ doanh nghiệp</p><p class="org">Công ty TNHH Gà Vàng — bán buôn thực phẩm, Bình Dương</p><p style="margin-top:10px">Khách hàng dịch vụ tài chính – kế toán của ACAC.</p></div><div class="card testi"><p class="who">Anh Vũ — CEO</p><p class="org">Bravesoft Việt Nam</p><p style="margin-top:10px">Khách hàng dịch vụ của ACAC.</p></div><div class="card testi"><p class="who">Chủ cơ sở</p><p class="org">Cốm Phố Xưa</p><p style="margin-top:10px">Khách hàng dịch vụ của ACAC.</p></div><div class="card testi"><p class="who">Anh Tuấn Anh</p><p class="org">Bệnh viện Mỹ Phát</p><p style="margin-top:10px">Khách hàng dịch vụ của ACAC.</p></div><div class="card testi"><p class="who">Anh Nguyên (CEO) &amp; Chị Hảo (KTT)</p><p class="org">Hợp tác WinWin</p><p style="margin-top:10px">Doanh nghiệp đồng hành cùng ACAC ở cả góc độ CEO và kế toán trưởng.</p></div><div class="card testi"><p class="who">Chị Thu</p><p class="org">Vận tải Quốc tế Bách Thế</p><p style="margin-top:10px">Khách hàng dịch vụ của ACAC.</p></div><div class="card testi"><p class="who">Ban lãnh đạo</p><p class="org">SX TM Huy Hoàng HP</p><p style="margin-top:10px">Khách hàng dịch vụ của ACAC.</p></div><div class="card testi"><p class="who">Ban lãnh đạo</p><p class="org">Thời trang OBEBI</p><p style="margin-top:10px">Khách hàng dịch vụ của ACAC.</p></div></div>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Học viên Kế toán trưởng</span><h2>HỌC VIÊN KTT BẢN LĨNH TÀI NĂNG</h2></div>
+    <div class="grid g2" id="testi-ktt"><div class="card testi"><p class="who">Võ Thị Quỳnh Nhi</p><p class="org">Học viên khóa K18</p><span class="result">Đột phá lên vị trí Kế toán trưởng sau 6 tháng</span></div><div class="card testi"><p class="who">Phạm Lan Anh</p><p class="org">Học viên khóa K27</p><span class="result">Tăng thu nhập, thoát cảnh bận rộn triền miên</span></div><div class="card testi"><p class="who">Nhật Hằng</p><p class="org">Học viên khóa K5</p><span class="result">Nhận thêm job part-time 18,5 triệu đồng</span></div><div class="card testi"><p class="who">Nguyễn Hà My</p><p class="org">Học viên khóa K19</p><span class="result">Học viên chương trình Kế toán trưởng Bản lĩnh Tài năng</span></div><div class="card testi"><p class="who">Cao Huyền Thương</p><p class="org">Học viên khóa K30</p><span class="result">Thành công vượt trội với nghề kế toán</span></div></div>
+    <div class="sec-head" style="margin-top:44px"><span class="tag">Học viên AI</span><h2>HỌC VIÊN ỨNG DỤNG AI TRONG TCKT</h2></div>
+    <div class="grid g2" id="testi-ai"><div class="card testi"><p class="who">Nguyễn Khánh Linh</p><p class="org">Kế toán viên · TMĐT Bình Minh</p><blockquote>“Thời gian xử lý chứng từ cuối tháng giảm từ khoảng 14 giờ xuống 5 giờ; hai tháng gần nhất không còn sót hóa đơn chưa khớp. Em không còn phải ở lại làm khuya mỗi cuối tháng.”</blockquote><span class="result">Xử lý chứng từ cuối tháng: 14 giờ → 5 giờ</span></div><div class="card testi"><p class="who">Nguyễn Trúc Quỳnh</p><p class="org">Kế toán tổng hợp · Chuỗi mẹ và bé Baby Care</p><blockquote>“Thời gian nắm một văn bản luật mới giảm từ 3 giờ xuống 20 – 30 phút. Giờ mỗi khi có thông tư mới, cả phòng đều hỏi tôi trước tiên.”</blockquote><span class="result">Nắm văn bản luật mới: 3 giờ → 20–30 phút</span></div><div class="card testi"><p class="who">Đào Thị Hoa</p><p class="org">Kế toán trưởng · Dược phẩm An Khang</p><blockquote>“Chuẩn bị báo cáo phân tích từ 2 ngày xuống nửa buổi. Vai trò của tôi chuyển từ “người tổng hợp số liệu” sang “người được tin tưởng tham vấn”.”</blockquote><span class="result">Báo cáo phân tích: 2 ngày → nửa buổi</span></div><div class="card testi"><p class="who">Nguyễn Thị Minh Phương</p><p class="org">Kế toán trưởng · Tập đoàn Xây dựng Sông Hồng</p><blockquote>“Tỷ lệ giao dịch được rà soát mỗi kỳ tăng từ khoảng 30% lên gần 100%; phát hiện kịp một khoản chi phí vật tư bất thường 180 triệu đồng.”</blockquote><span class="result">Rà soát giao dịch: ~30% → gần 100%</span></div></div>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="sec-head"><span class="tag">Câu chuyện học viên</span><h2>CÂU CHUYỆN HỌC VIÊN ACAC</h2></div>
+    <div class="grid g3">
+      <div class="card story"><h3>Nhận job setup hệ thống kế toán cho doanh nghiệp</h3><p><b>Nguyễn Thị Cẩm Vân</b></p><p class="meta">5 phút đọc</p></div>
+      <div class="card story"><h3>Làm kế toán quản trị tại doanh nghiệp</h3><p><b>Vũ Thị Phương</b> · Khóa K80</p><p class="meta">5 phút đọc</p></div>
+      <div class="card story"><h3>Chuyển hướng sự nghiệp kế toán</h3><p><b>Dư Minh Trâm</b> · Khóa K45</p><p class="meta">5 phút đọc</p></div>
+      <div class="card story"><h3>Xây dựng quy trình kế toán chuẩn</h3><p><b>Phạm Thị Hà Trang</b> · Khóa K49</p><p class="meta">5 phút đọc</p></div>
+      <div class="card story"><h3>Quản lý đội ngũ kế toán hiệu quả</h3><p><b>Nguyễn Thị Lân</b> · Khóa K74</p><p class="meta">5 phút đọc</p></div>
+      <div class="card story"><h3>Thiết lập KPI cho phòng kế toán</h3><p><b>Cao Thị Ánh</b></p><p class="meta">5 phút đọc</p></div>
+      <div class="card story"><h3>Thu nhập từ 16 triệu lên hơn gấp đôi</h3><p><b>Nguyễn Thị Thảo</b></p><p class="meta">5 phút đọc</p></div>
+    </div>
+  </div></section>
+
+  <section class="blk soft"><div class="wrap">
+    <div class="sec-head"><span class="tag">Khách hàng tiêu biểu</span><h2>KHÁCH HÀNG TIÊU BIỂU THEO NGÀNH</h2></div>
+    <div class="card">
+      <p style="margin-bottom:0"><b>Đài Truyền hình Việt Nam (VTV)</b> — ACAC tư vấn xây dựng Sổ tay kế toán cho Đài Truyền hình Việt Nam và 21 đơn vị thành viên.</p>
+    </div>
+    <div class="grid g3" style="margin-top:18px">
+      <div class="card"><h3>Sản xuất · Xây dựng · Kỹ thuật</h3><div>
+        <span class="chip">Tư vấn thiết kế An Nguyễn</span><span class="chip">Nam Châm GAOMS</span><span class="chip">CPMI Group</span><span class="chip">Cơ khí An Vạn Phúc</span><span class="chip">In Miligo</span><span class="chip">Napaco Việt Nam</span><span class="chip">HASY Việt Nam</span><span class="chip">Cơ khí Xây dựng Toàn Cầu</span><span class="chip">May Hữu Nghị</span><span class="chip">Huy Hoàng HP</span>
+      </div></div>
+      <div class="card"><h3>Thương mại · Bán lẻ · F&amp;B</h3><div>
+        <span class="chip">Tập đoàn Skymond</span><span class="chip">TABA Global</span><span class="chip">TVT Global Group</span><span class="chip">Suất ăn Hà Nội</span><span class="chip">TM–DV Minh Khuê</span><span class="chip">OBEBI Fashion</span><span class="chip">TTD Ecom</span><span class="chip">BICA Holdings</span>
+      </div></div>
+      <div class="card"><h3>Dịch vụ · Công nghệ · Y tế</h3><div>
+        <span class="chip">Elepharma</span><span class="chip">Vận tải Quốc tế Bách Thế</span><span class="chip">New Vision Kinh Môn</span><span class="chip">Dược phẩm Medzavy</span><span class="chip">Bravesoft Việt Nam</span><span class="chip">UP English</span><span class="chip">Tư vấn H.A.S</span><span class="chip">Bệnh viện Mỹ Phát</span>
+      </div></div>
+    </div>
+    <p class="note" style="margin-top:14px">Hơn 200 doanh nghiệp đã đồng hành cùng ACAC — danh sách trích một phần, được công bố khi khách hàng đồng ý (theo Hồ sơ năng lực ACAC 2026).</p>
+    <div style="margin-top:26px;text-align:center">
+      <a href="#dich-vu" class="btn">Trở thành khách hàng tiếp theo của ACAC</a>
+    </div>
+  </div></section>
+</div>
+
+
+<section class="blk" id="goi-1"><div class="wrap">
+<p><a href="#dich-vu">← Quay lại tất cả gói dịch vụ</a></p>
+<div class="detail-hero"><p class="slogan" style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết gói dịch vụ</p>
+<h2>Gói 1: Xây dựng hệ thống Tài chính – Kế toán – Thuế</h2>
+<p class="lead" style="color:var(--muted);max-width:820px">Dựng lại toàn bộ hệ thống tài chính – kế toán – thuế cho doanh nghiệp: bộ máy, quy chế, quy trình, biểu mẫu và báo cáo. ACAC chỉ bàn giao khi hệ thống tự vận hành được mà không cần ACAC đứng cạnh.</p>
+<div class="kv">
+<div class="cell"><b>Thời gian triển khai</b><span>3 – 6 tháng</span></div>
+<div class="cell"><b>Hình thức</b><span>Triển khai tại doanh nghiệp + đồng hành online</span></div>
+<div class="cell"><b>Chuyên gia phụ trách</b><span>Hòa Lê</span></div>
+<div class="cell"><b>Báo giá</b><span>Theo quy mô &amp; hiện trạng DN</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Nỗi đau gói này giải quyết</h3><ul class="tick"><li>Sổ sách rối, số liệu các bộ phận vênh nhau</li><li>Phụ thuộc hoàn toàn vào một kế toán</li><li>CEO không có báo cáo tin cậy để ra quyết định</li></ul></div>
+<div class="card"><h3>Phạm vi triển khai</h3><ul class="tick"><li>Khảo sát và chẩn đoán hiện trạng TCKT</li><li>Thiết kế bộ máy và phân công phòng TCKT</li><li>Xây quy chế, quy trình, biểu mẫu chuẩn</li><li>Thiết lập hệ thống báo cáo quản trị</li></ul></div>
+<div class="card"><h3>Kết quả doanh nghiệp nhận được</h3><ul class="tick"><li>Hệ thống TCKT vận hành độc lập</li><li>Bộ quy chế – quy trình – biểu mẫu hoàn chỉnh</li><li>Đội kế toán được huấn luyện tại chỗ</li><li>Hậu kiểm 30 – 60 – 90 ngày sau bàn giao</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="#nhan-bao-gia">Nhận báo giá gói này</a> <a class="btn ghost" href="#dich-vu">Xem các gói khác</a></p>
+</div></section>
+<section class="blk" id="goi-2"><div class="wrap">
+<p><a href="#dich-vu">← Quay lại tất cả gói dịch vụ</a></p>
+<div class="detail-hero"><p class="slogan" style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết gói dịch vụ</p>
+<h2>Gói 2: Tư vấn &amp; Coaching hệ thống TCKT cho CEO</h2>
+<p class="lead" style="color:var(--muted);max-width:820px">Đồng hành trực tiếp cùng CEO trên chính số liệu của doanh nghiệp: đọc hiểu bức tranh tài chính, dựng kế hoạch và kiểm soát hệ thống TCKT như một giám đốc tài chính thực thụ.</p>
+<div class="kv">
+<div class="cell"><b>Thời gian triển khai</b><span>Coaching 3 – 6 tháng</span></div>
+<div class="cell"><b>Hình thức</b><span>Coaching 1:1 / tư vấn theo buổi, vụ việc / gói cố vấn thường niên</span></div>
+<div class="cell"><b>Chuyên gia phụ trách</b><span>Hòa Lê</span></div>
+<div class="cell"><b>Báo giá</b><span>Theo quy mô &amp; hiện trạng DN</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Nỗi đau gói này giải quyết</h3><ul class="tick"><li>Không đọc được báo cáo tài chính</li><li>Không biết tiền đang nằm ở đâu, mảng nào lỗ</li><li>Ra quyết định tài chính theo cảm tính</li></ul></div>
+<div class="card"><h3>Phạm vi triển khai</h3><ul class="tick"><li>Coaching 1:1 theo lộ trình 3 – 6 tháng</li><li>Tư vấn theo buổi hoặc theo vụ việc phát sinh</li><li>Gói cố vấn thường niên cho CEO</li><li>Làm việc trên dữ liệu thật của doanh nghiệp</li></ul></div>
+<div class="card"><h3>Kết quả doanh nghiệp nhận được</h3><ul class="tick"><li>CEO đọc và dùng được số liệu tài chính</li><li>Có kế hoạch tài chính – dòng tiền rõ ràng</li><li>Báo cáo sau mỗi buổi làm việc</li><li>Hệ thống kiểm soát TCKT trong tầm tay CEO</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="#nhan-bao-gia">Nhận báo giá gói này</a> <a class="btn ghost" href="#dich-vu">Xem các gói khác</a></p>
+</div></section>
+<section class="blk" id="goi-3"><div class="wrap">
+<p><a href="#dich-vu">← Quay lại tất cả gói dịch vụ</a></p>
+<div class="detail-hero"><p class="slogan" style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết gói dịch vụ</p>
+<h2>Gói 3: Kế toán – Thuế trọn gói</h2>
+<p class="lead" style="color:var(--muted);max-width:820px">ACAC đảm nhiệm toàn bộ công tác kế toán – thuế hàng tháng cho doanh nghiệp: ghi sổ, kê khai, báo cáo đúng hạn và có cảnh báo rủi ro — bao gồm cả hộ kinh doanh và doanh nghiệp thương mại điện tử theo Nghị định 68/2026/NĐ-CP.</p>
+<div class="kv">
+<div class="cell"><b>Thời gian triển khai</b><span>Hợp đồng theo năm</span></div>
+<div class="cell"><b>Hình thức</b><span>Phí theo quy mô và khối lượng chứng từ</span></div>
+<div class="cell"><b>Chuyên gia phụ trách</b><span>Phạm Ngọc Anh</span></div>
+<div class="cell"><b>Báo giá</b><span>Theo quy mô &amp; hiện trạng DN</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Nỗi đau gói này giải quyết</h3><ul class="tick"><li>Kê khai trễ hạn, sai sót bị phạt</li><li>Chỉ nộp tờ khai, không ai cảnh báo rủi ro</li><li>Chi phí nuôi phòng kế toán cố định cao</li></ul></div>
+<div class="card"><h3>Phạm vi triển khai</h3><ul class="tick"><li>Ghi sổ và hạch toán chứng từ hàng tháng</li><li>Kê khai thuế GTGT, TNCN, TNDN đúng hạn</li><li>Báo cáo tài chính và quyết toán năm</li><li>Hộ kinh doanh &amp; TMĐT theo NĐ 68/2026/NĐ-CP</li></ul></div>
+<div class="card"><h3>Kết quả doanh nghiệp nhận được</h3><ul class="tick"><li>Hồ sơ kế toán – thuế đầy đủ, đúng hạn</li><li>Cảnh báo rủi ro ngay khi phát sinh</li><li>Một đầu mối phụ trách xuyên suốt</li><li>Chi phí linh hoạt theo khối lượng chứng từ</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="#nhan-bao-gia">Nhận báo giá gói này</a> <a class="btn ghost" href="#dich-vu">Xem các gói khác</a></p>
+</div></section>
+<section class="blk" id="goi-4"><div class="wrap">
+<p><a href="#dich-vu">← Quay lại tất cả gói dịch vụ</a></p>
+<div class="detail-hero"><p class="slogan" style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết gói dịch vụ</p>
+<h2>Gói 4: Kế toán trưởng đồng hành: Thuế &amp; Quản trị</h2>
+<p class="lead" style="color:var(--muted);max-width:820px">Một kế toán trưởng giàu kinh nghiệm của ACAC đồng hành cùng doanh nghiệp trong 6 – 12 tháng với 3 phạm vi lựa chọn: thuế, quản trị, hoặc toàn diện cả hai.</p>
+<div class="kv">
+<div class="cell"><b>Thời gian triển khai</b><span>6 – 12 tháng, gia hạn theo năm</span></div>
+<div class="cell"><b>Hình thức</b><span>Kế toán trưởng thuê ngoài, đồng hành định kỳ</span></div>
+<div class="cell"><b>Chuyên gia phụ trách</b><span>Hòa Lê</span></div>
+<div class="cell"><b>Báo giá</b><span>Theo quy mô &amp; hiện trạng DN</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Nỗi đau gói này giải quyết</h3><ul class="tick"><li>Có kế toán viên nhưng thiếu người dẫn dắt</li><li>Thuế làm theo thói quen, không có kế hoạch</li><li>Thiếu báo cáo quản trị phục vụ điều hành</li></ul></div>
+<div class="card"><h3>Phạm vi triển khai</h3><ul class="tick"><li>Phạm vi Thuế: kế hoạch và kiểm soát thuế</li><li>Phạm vi Quản trị: báo cáo và phân tích quản trị</li><li>Phạm vi Toàn diện: thuế + quản trị</li><li>Điều hành và huấn luyện đội kế toán nội bộ</li></ul></div>
+<div class="card"><h3>Kết quả doanh nghiệp nhận được</h3><ul class="tick"><li>Có kế toán trưởng thực thụ dẫn dắt bộ máy</li><li>Kế hoạch thuế chủ động từ đầu năm</li><li>Báo cáo quản trị định kỳ cho CEO</li><li>Đội ngũ nội bộ trưởng thành theo lộ trình</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="#nhan-bao-gia">Nhận báo giá gói này</a> <a class="btn ghost" href="#dich-vu">Xem các gói khác</a></p>
+</div></section>
+<section class="blk" id="goi-5"><div class="wrap">
+<p><a href="#dich-vu">← Quay lại tất cả gói dịch vụ</a></p>
+<div class="detail-hero"><p class="slogan" style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết gói dịch vụ</p>
+<h2>Gói 5: Rà soát số liệu, sổ sách &amp; Báo cáo tài chính</h2>
+<p class="lead" style="color:var(--muted);max-width:820px">Soát xét độc lập toàn bộ số liệu, sổ sách và báo cáo tài chính theo con mắt kiểm toán viên: phát hiện sai lệch, chênh lệch và điểm yếu hệ thống trước khi chúng thành rủi ro.</p>
+<div class="kv">
+<div class="cell"><b>Thời gian triển khai</b><span>2 – 4 tuần mỗi kỳ</span></div>
+<div class="cell"><b>Hình thức</b><span>Theo tháng / quý / năm</span></div>
+<div class="cell"><b>Chuyên gia phụ trách</b><span>Đỗ Thanh Sơn</span></div>
+<div class="cell"><b>Báo giá</b><span>Theo quy mô &amp; hiện trạng DN</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Nỗi đau gói này giải quyết</h3><ul class="tick"><li>Nghi ngờ số liệu nhưng không biết sai ở đâu</li><li>Sổ sách tích lũy sai nhiều kỳ</li><li>Chuẩn bị kiểm toán, vay vốn, gọi vốn</li></ul></div>
+<div class="card"><h3>Phạm vi triển khai</h3><ul class="tick"><li>Rà soát số liệu và sổ sách theo kỳ</li><li>Đối chiếu chứng từ — sổ — báo cáo</li><li>Kiểm tra BCTC trước phát hành</li><li>Đề xuất phương án điều chỉnh, khắc phục</li></ul></div>
+<div class="card"><h3>Kết quả doanh nghiệp nhận được</h3><ul class="tick"><li>Báo cáo rà soát chi tiết từng vấn đề</li><li>Số liệu được làm sạch, khớp đúng</li><li>Danh mục rủi ro kèm mức độ ưu tiên</li><li>Lộ trình khắc phục rõ ràng theo kỳ</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="#nhan-bao-gia">Nhận báo giá gói này</a> <a class="btn ghost" href="#dich-vu">Xem các gói khác</a></p>
+</div></section>
+<section class="blk" id="goi-6"><div class="wrap">
+<p><a href="#dich-vu">← Quay lại tất cả gói dịch vụ</a></p>
+<div class="detail-hero"><p class="slogan" style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết gói dịch vụ</p>
+<h2>Gói 6: Rà soát rủi ro thuế, hỗ trợ quyết toán &amp; giải trình</h2>
+<p class="lead" style="color:var(--muted);max-width:820px">Đánh giá rủi ro thuế toàn diện, chuẩn bị hồ sơ quyết toán và đồng hành giải trình với cơ quan thuế — để doanh nghiệp bước vào kỳ quyết toán với thế chủ động.</p>
+<div class="kv">
+<div class="cell"><b>Thời gian triển khai</b><span>2 – 6 tuần</span></div>
+<div class="cell"><b>Hình thức</b><span>Theo kỳ quyết toán hoặc theo vụ việc</span></div>
+<div class="cell"><b>Chuyên gia phụ trách</b><span>Bùi Thị Thu Hướng</span></div>
+<div class="cell"><b>Báo giá</b><span>Theo quy mô &amp; hiện trạng DN</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Nỗi đau gói này giải quyết</h3><ul class="tick"><li>Sắp quyết toán thuế, hồ sơ chưa sẵn sàng</li><li>Nhận thông báo kiểm tra, lo lắng rủi ro truy thu</li><li>Chi phí, hóa đơn nhiều điểm chưa chắc chắn</li></ul></div>
+<div class="card"><h3>Phạm vi triển khai</h3><ul class="tick"><li>Rà soát rủi ro thuế toàn diện</li><li>Hoàn thiện hồ sơ quyết toán thuế</li><li>Chuẩn bị tài liệu và phương án giải trình</li><li>Đồng hành trong quá trình làm việc với cơ quan thuế</li></ul></div>
+<div class="card"><h3>Kết quả doanh nghiệp nhận được</h3><ul class="tick"><li>Bản đồ rủi ro thuế theo mức độ</li><li>Hồ sơ quyết toán đầy đủ, có căn cứ</li><li>Phương án giải trình được chuẩn bị trước</li><li>Giảm thiểu nguy cơ truy thu, xử phạt</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="#nhan-bao-gia">Nhận báo giá gói này</a> <a class="btn ghost" href="#dich-vu">Xem các gói khác</a></p>
+</div></section>
+<section class="blk" id="goi-7"><div class="wrap">
+<p><a href="#dich-vu">← Quay lại tất cả gói dịch vụ</a></p>
+<div class="detail-hero"><p class="slogan" style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết gói dịch vụ</p>
+<h2>Gói 7: Báo cáo quản trị, Dashboard &amp; CFO đồng hành</h2>
+<p class="lead" style="color:var(--muted);max-width:820px">Xây hệ thống báo cáo quản trị và dashboard tài chính để CEO nhìn thấy bức tranh doanh nghiệp theo thời gian thực, kèm dịch vụ CFO đồng hành phân tích và tư vấn định kỳ.</p>
+<div class="kv">
+<div class="cell"><b>Thời gian triển khai</b><span>1 – 3 tháng thiết lập</span></div>
+<div class="cell"><b>Hình thức</b><span>Thiết lập hệ thống + đồng hành theo tháng / quý</span></div>
+<div class="cell"><b>Chuyên gia phụ trách</b><span>Hòa Lê</span></div>
+<div class="cell"><b>Báo giá</b><span>Theo quy mô &amp; hiện trạng DN</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Nỗi đau gói này giải quyết</h3><ul class="tick"><li>Báo cáo nộp lên chỉ là con số, không có phân tích</li><li>Không biết mảng kinh doanh nào thực sự có lãi</li><li>Quyết định chậm vì chờ tổng hợp số liệu</li></ul></div>
+<div class="card"><h3>Phạm vi triển khai</h3><ul class="tick"><li>Thiết kế bộ chỉ số và báo cáo quản trị</li><li>Xây dashboard tài chính trực quan</li><li>CFO đồng hành phân tích theo tháng / quý</li><li>Cảnh báo sớm các chỉ số bất thường</li></ul></div>
+<div class="card"><h3>Kết quả doanh nghiệp nhận được</h3><ul class="tick"><li>Dashboard tài chính cập nhật định kỳ</li><li>Báo cáo quản trị trả lời đúng câu hỏi của CEO</li><li>Buổi phân tích cùng CFO mỗi kỳ</li><li>Quyết định dựa trên số liệu kịp thời</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="#nhan-bao-gia">Nhận báo giá gói này</a> <a class="btn ghost" href="#dich-vu">Xem các gói khác</a></p>
+</div></section>
+<section class="blk" id="goi-8"><div class="wrap">
+<p><a href="#dich-vu">← Quay lại tất cả gói dịch vụ</a></p>
+<div class="detail-hero"><p class="slogan" style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết gói dịch vụ</p>
+<h2>Gói 8: Ứng dụng AI &amp; Chuyển đổi số TCKT</h2>
+<p class="lead" style="color:var(--muted);max-width:820px">Đưa AI vào phòng tài chính – kế toán một cách có kiểm soát: trợ lý AI riêng cho doanh nghiệp, 130+ prompt mẫu và 4 workflow chuẩn cho các nghiệp vụ lặp lại nhiều nhất.</p>
+<div class="kv">
+<div class="cell"><b>Thời gian triển khai</b><span>4 – 12 tuần</span></div>
+<div class="cell"><b>Hình thức</b><span>Triển khai + huấn luyện đội ngũ</span></div>
+<div class="cell"><b>Chuyên gia phụ trách</b><span>Hòa Lê</span></div>
+<div class="cell"><b>Báo giá</b><span>Theo quy mô &amp; hiện trạng DN</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Nỗi đau gói này giải quyết</h3><ul class="tick"><li>Nhập liệu, đối chiếu thủ công tốn thời gian</li><li>Cuối tháng tăng ca vì dồn việc</li><li>Muốn dùng AI nhưng không biết bắt đầu từ đâu</li></ul></div>
+<div class="card"><h3>Phạm vi triển khai</h3><ul class="tick"><li>Khảo sát quy trình và điểm ứng dụng AI</li><li>Xây trợ lý AI riêng cho phòng TCKT</li><li>Thư viện 130+ prompt mẫu theo nghiệp vụ</li><li>Chuẩn hóa 4 workflow kế toán – thuế</li></ul></div>
+<div class="card"><h3>Kết quả doanh nghiệp nhận được</h3><ul class="tick"><li>Trợ lý AI vận hành trên dữ liệu doanh nghiệp</li><li>Đội ngũ được huấn luyện dùng AI có kiểm soát</li><li>Giảm mạnh thời gian xử lý việc lặp lại</li><li>Quy trình số hóa được tài liệu hóa đầy đủ</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="#nhan-bao-gia">Nhận báo giá gói này</a> <a class="btn ghost" href="#dich-vu">Xem các gói khác</a></p>
+</div></section>
+<section class="blk" id="khoa-1"><div class="wrap">
+<p><a href="#khoa-hoc">← Quay lại tất cả khóa học kế toán</a></p>
+<div class="detail-hero"><p style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết khóa học</p>
+<h2>Kế toán trưởng Bản lĩnh Tài năng</h2>
+<p style="color:var(--muted);max-width:820px">Chương trình huấn luyện toàn diện để kế toán bước lên vị trí kế toán trưởng: vững chuyên môn, có hệ thống và đủ bản lĩnh dẫn dắt tài chính doanh nghiệp.</p>
+<div class="kv">
+<div class="cell"><b>Chương trình</b><span>8 chương · 130+ bài giảng</span></div>
+<div class="cell"><b>Thời lượng</b><span>3 – 6 tháng</span></div>
+<div class="cell"><b>Hình thức</b><span>Online + coaching đồng hành</span></div>
+<div class="cell"><b>Học phí niêm yết</b><span style="color:var(--red)">12.000.000đ</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Khóa học dành cho ai</h3><ul class="tick"><li>Kế toán tổng hợp muốn lên vị trí kế toán trưởng</li><li>Kế toán trưởng muốn chuẩn hóa hệ thống và nâng tầm bản lĩnh</li><li>Người làm kế toán nhiều năm nhưng thiếu lộ trình thăng tiến rõ ràng</li></ul></div>
+<div class="card"><h3>Nội dung chương trình</h3><ul class="tick"><li>8 chương huấn luyện theo lộ trình nghề kế toán trưởng</li><li>130+ bài giảng chuyên sâu</li><li>Học thực hành — nộp bài — chữa bài — ứng dụng theo phương pháp 4K</li><li>Nội dung bám sát công việc thật tại doanh nghiệp</li></ul></div>
+<div class="card"><h3>Đầu ra &amp; cam kết</h3><ul class="tick"><li>Cam kết đạt vị trí Kế toán trưởng</li><li>Mức lương tối thiểu 20 triệu đồng/tháng sau chương trình</li><li>Năng lực xây dựng và vận hành hệ thống TCKT</li><li>Giảng dạy bởi đội ngũ chuyên gia ACAC, dẫn dắt bởi Hòa Lê</li></ul></div>
+</div>
+<p class="note" style="margin-top:18px">Học phí niêm yết — liên hệ để nhận ưu đãi hiện hành. Tư vấn lộ trình học: hotline/Zalo <a href="tel:0964634525"><b>0964 634 525</b></a>.</p>
+<p style="margin-top:14px"><a class="btn" href="https://ketoantruong.acac.vn/banlinhtainangai" target="_blank" rel="noopener">Xem trang đăng ký khóa học</a> <a class="btn ghost" href="tel:0964634525">Tư vấn: 0964 634 525</a></p>
+</div></section>
+<section class="blk" id="khoa-2"><div class="wrap">
+<p><a href="#khoa-hoc">← Quay lại tất cả khóa học kế toán</a></p>
+<div class="detail-hero"><p style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết khóa học</p>
+<h2>Kế toán trưởng Bản lĩnh Tài năng tích hợp AI</h2>
+<p style="color:var(--muted);max-width:820px">Phiên bản tích hợp của chương trình Kế toán trưởng: toàn bộ nội dung KTT cộng thêm 8 chương ứng dụng AI chuyên sâu trong tài chính – kế toán – thuế.</p>
+<div class="kv">
+<div class="cell"><b>Chương trình</b><span>16 chương (8 KTT + 8 AI) · 170+ video</span></div>
+<div class="cell"><b>Thời lượng</b><span>24 tuần</span></div>
+<div class="cell"><b>Hình thức</b><span>Online + coaching 24 tuần</span></div>
+<div class="cell"><b>Học phí niêm yết</b><span style="color:var(--red)">14.000.000đ</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Khóa học dành cho ai</h3><ul class="tick"><li>Kế toán, kế toán trưởng muốn dẫn đầu xu hướng AI trong nghề</li><li>Người muốn vừa nâng vị trí, vừa làm chủ công cụ AI</li><li>Học viên chương trình KTT muốn học tiếp phần AI chuyên sâu</li></ul></div>
+<div class="card"><h3>Nội dung chương trình</h3><ul class="tick"><li>8 chương Kế toán trưởng Bản lĩnh Tài năng</li><li>8 chương Ứng dụng AI trong TCKT</li><li>170+ video bài giảng</li><li>50 bộ mẫu biểu và 80+ prompt ứng dụng ngay</li></ul></div>
+<div class="card"><h3>Đầu ra &amp; cam kết</h3><ul class="tick"><li>Coaching đồng hành suốt 24 tuần</li><li>Đạt năng lực kế toán trưởng theo chuẩn ACAC</li><li>Làm chủ AI trong công việc kế toán – thuế hàng ngày</li><li>Bộ mẫu biểu và prompt mang về dùng ngay</li></ul></div>
+</div>
+<p class="note" style="margin-top:18px">Học phí niêm yết — liên hệ để nhận ưu đãi hiện hành. Tư vấn lộ trình học: hotline/Zalo <a href="tel:0964634525"><b>0964 634 525</b></a>.</p>
+<p style="margin-top:14px"><a class="btn" href="https://ketoantruong.acac.vn/banlinhtainangai" target="_blank" rel="noopener">Xem trang đăng ký khóa học</a> <a class="btn ghost" href="tel:0964634525">Tư vấn: 0964 634 525</a></p>
+</div></section>
+<section class="blk" id="khoa-3"><div class="wrap">
+<p><a href="#khoa-hoc">← Quay lại tất cả khóa học kế toán</a></p>
+<div class="detail-hero"><p style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết khóa học</p>
+<h2>Kế toán tổng hợp chuyên nghiệp</h2>
+<p style="color:var(--muted);max-width:820px">Khóa nền tảng cho kế toán viên: hạch toán vững trên cả 4 loại hình doanh nghiệp, do chuyên gia kiểm toán Đỗ Thanh Sơn trực tiếp giảng dạy.</p>
+<div class="kv">
+<div class="cell"><b>Chương trình</b><span>9 chương · 60+ video</span></div>
+<div class="cell"><b>Thời lượng</b><span>16 tuần</span></div>
+<div class="cell"><b>Hình thức</b><span>Online trên elearning.acac.vn</span></div>
+<div class="cell"><b>Học phí niêm yết</b><span style="color:var(--red)">6.000.000đ</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Khóa học dành cho ai</h3><ul class="tick"><li>Kế toán viên mới vào nghề cần nền tảng vững</li><li>Kế toán chỉ quen một loại hình doanh nghiệp</li><li>Sinh viên, người chuyển ngành sang kế toán</li></ul></div>
+<div class="card"><h3>Nội dung chương trình</h3><ul class="tick"><li>9 chương theo quy trình kế toán tổng hợp</li><li>60+ video bài giảng chi tiết</li><li>Thực hành hạch toán trên 4 loại hình doanh nghiệp</li><li>Giảng viên: Đỗ Thanh Sơn — chuyên gia kiểm toán</li></ul></div>
+<div class="card"><h3>Đầu ra &amp; cam kết</h3><ul class="tick"><li>Hạch toán vững 4 loại hình doanh nghiệp</li><li>Tự tin đảm nhiệm vị trí kế toán tổng hợp</li><li>Nền tảng để học tiếp lên Kế toán trưởng</li><li>Học mọi lúc trên nền tảng e-learning của ACAC</li></ul></div>
+</div>
+<p class="note" style="margin-top:18px">Học phí niêm yết — liên hệ để nhận ưu đãi hiện hành. Tư vấn lộ trình học: hotline/Zalo <a href="tel:0964634525"><b>0964 634 525</b></a>.</p>
+<p style="margin-top:14px"> <a class="btn ghost" href="tel:0964634525">Tư vấn: 0964 634 525</a></p>
+</div></section>
+<section class="blk" id="khoa-4"><div class="wrap">
+<p><a href="#khoa-hoc">← Quay lại tất cả khóa học kế toán</a></p>
+<div class="detail-hero"><p style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết khóa học</p>
+<h2>Ứng dụng AI chuyên sâu trong TCKT</h2>
+<p style="color:var(--muted);max-width:820px">Chương trình giúp kế toán làm chủ AI trong công việc hàng ngày: xử lý chứng từ, đối chiếu, lập báo cáo nhanh hơn nhiều lần mà vẫn kiểm soát được chất lượng.</p>
+<div class="kv">
+<div class="cell"><b>Chương trình</b><span>7 + 1 chương · 130+ prompt</span></div>
+<div class="cell"><b>Thời lượng</b><span>12 tuần đồng hành</span></div>
+<div class="cell"><b>Hình thức</b><span>Online + trợ lý AI riêng</span></div>
+<div class="cell"><b>Học phí niêm yết</b><span style="color:var(--red)">5.000.000đ</span></div>
+</div></div>
+<div class="grid g3">
+<div class="card"><h3>Khóa học dành cho ai</h3><ul class="tick"><li>Kế toán đang quá tải với công việc thủ công, lặp lại</li><li>Kế toán trưởng muốn số hóa phòng kế toán</li><li>Người muốn nâng vị thế nghề nghiệp bằng năng lực AI</li></ul></div>
+<div class="card"><h3>Nội dung chương trình</h3><ul class="tick"><li>7 chương chính + 1 chương chuyên sâu</li><li>Thư viện 130+ prompt theo nghiệp vụ kế toán – thuế</li><li>Xây trợ lý AI riêng cho công việc cá nhân</li><li>Đồng hành và chữa bài trong 12 tuần</li></ul></div>
+<div class="card"><h3>Đầu ra &amp; cam kết</h3><ul class="tick"><li>Có trợ lý AI riêng phục vụ công việc</li><li>Rút ngắn mạnh thời gian xử lý chứng từ, đối chiếu</li><li>Quy trình ứng dụng AI có kiểm soát, an toàn dữ liệu</li><li>Năng lực khác biệt rõ rệt trên thị trường lao động</li></ul></div>
+</div>
+<p class="note" style="margin-top:18px">Học phí niêm yết — liên hệ để nhận ưu đãi hiện hành. Tư vấn lộ trình học: hotline/Zalo <a href="tel:0964634525"><b>0964 634 525</b></a>.</p>
+<p style="margin-top:14px"> <a class="btn ghost" href="tel:0964634525">Tư vấn: 0964 634 525</a></p>
+</div></section>
+<section class="blk" id="chuong-trinh-ceo-1"><div class="wrap">
+<p><a href="#chu-dn">← Quay lại chương trình cho chủ doanh nghiệp</a></p>
+<div class="detail-hero"><p style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết chương trình</p>
+<h2>Quản trị Tài chính – Kế toán – Thuế dành cho CEO</h2>
+<p style="color:var(--muted);max-width:820px">Chương trình quản trị TCKT trọn gói cho chủ doanh nghiệp: 6 chuyên đề cốt lõi, bộ 50 dashboard &amp; biểu mẫu mang về dùng ngay, kèm buổi khám bệnh doanh nghiệp 1:1 và buổi coaching chuyên sâu.</p>
+<div class="kv">
+<div class="cell"><b>Thời lượng / đồng hành</b><span>2 tháng đồng hành</span></div>
+<div class="cell"><b>Hình thức</b><span>Học theo chuyên đề + kèm cặp thực tế</span></div>
+<div class="cell"><b>Tư vấn chương trình</b><span>Hotline 0965 049 434</span></div>
+</div></div>
+<div class="grid g2">
+<div class="card"><h3>Nội dung &amp; phạm vi</h3><ul class="tick"><li>6 chuyên đề quản trị TCKT dành cho CEO</li><li>50 dashboard &amp; biểu mẫu quản trị tài chính</li><li>01 buổi khám bệnh doanh nghiệp 1:1</li><li>01 buổi coaching chuyên sâu sau chương trình</li></ul></div>
+<div class="card"><h3>Kết quả CEO nhận được</h3><ul class="tick"><li>Đọc hiểu BCTC và ra quyết định bằng số liệu</li><li>Chủ động kế hoạch tài chính và dòng tiền</li><li>Có bộ công cụ quản trị dùng ngay tại doanh nghiệp</li><li>Hotline tư vấn riêng cho khóa CEO: 0965 049 434</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="tel:0965049434">Gọi tư vấn: 0965 049 434</a> <a class="btn ghost" href="#chu-dn">Xem chương trình khác</a></p>
+</div></section>
+<section class="blk" id="chuong-trinh-ceo-2"><div class="wrap">
+<p><a href="#chu-dn">← Quay lại chương trình cho chủ doanh nghiệp</a></p>
+<div class="detail-hero"><p style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết chương trình</p>
+<h2>Coaching CEO 1:1 &amp; Tư vấn theo vụ việc</h2>
+<p style="color:var(--muted);max-width:820px">Chuyên gia ACAC ngồi cùng CEO trên chính số liệu của doanh nghiệp: mỗi buổi 2 giờ, xử lý từng vấn đề tài chính – kế toán – thuế cụ thể, có báo cáo sau mỗi buổi trong 3 ngày.</p>
+<div class="kv">
+<div class="cell"><b>Thời lượng / đồng hành</b><span>Coaching 3 – 6 tháng</span></div>
+<div class="cell"><b>Hình thức</b><span>1:1 trên dữ liệu thật của doanh nghiệp</span></div>
+<div class="cell"><b>Tư vấn chương trình</b><span>Hotline 0965 049 434</span></div>
+</div></div>
+<div class="grid g2">
+<div class="card"><h3>Nội dung &amp; phạm vi</h3><ul class="tick"><li>Coaching 1:1 theo lộ trình 3 – 6 tháng</li><li>Mỗi buổi 2 giờ, làm việc trên dữ liệu thật</li><li>Tư vấn theo vụ việc phát sinh tại doanh nghiệp</li><li>Báo cáo kết quả sau mỗi buổi trong vòng 3 ngày</li></ul></div>
+<div class="card"><h3>Kết quả CEO nhận được</h3><ul class="tick"><li>Từng vấn đề tài chính được xử lý tận gốc</li><li>CEO nắm được hệ thống kiểm soát TCKT</li><li>Quyết định tài chính có chuyên gia phản biện</li><li>Lộ trình cải thiện rõ ràng theo từng giai đoạn</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="tel:0965049434">Gọi tư vấn: 0965 049 434</a> <a class="btn ghost" href="#chu-dn">Xem chương trình khác</a></p>
+</div></section>
+<section class="blk" id="chuong-trinh-ceo-3"><div class="wrap">
+<p><a href="#chu-dn">← Quay lại chương trình cho chủ doanh nghiệp</a></p>
+<div class="detail-hero"><p style="color:var(--red);font-weight:700;margin:0 0 6px">Chi tiết chương trình</p>
+<h2>Đào tạo in-house theo yêu cầu doanh nghiệp</h2>
+<p style="color:var(--muted);max-width:820px">ACAC thiết kế chương trình đào tạo riêng cho đội ngũ tài chính – kế toán và ban lãnh đạo của từng doanh nghiệp, bám sát ngành nghề, quy mô và vấn đề thật đang gặp.</p>
+<div class="kv">
+<div class="cell"><b>Thời lượng / đồng hành</b><span>Theo nhu cầu doanh nghiệp</span></div>
+<div class="cell"><b>Hình thức</b><span>Đào tạo tại doanh nghiệp / online</span></div>
+<div class="cell"><b>Tư vấn chương trình</b><span>Hotline 0965 049 434</span></div>
+</div></div>
+<div class="grid g2">
+<div class="card"><h3>Nội dung &amp; phạm vi</h3><ul class="tick"><li>Khảo sát nhu cầu và hiện trạng đội ngũ</li><li>Thiết kế chương trình riêng theo doanh nghiệp</li><li>Đào tạo trên số liệu và tình huống thật</li><li>Đánh giá kết quả sau đào tạo</li></ul></div>
+<div class="card"><h3>Kết quả CEO nhận được</h3><ul class="tick"><li>Đội ngũ đồng đều về chuẩn chuyên môn</li><li>Áp dụng ngay vào công việc sau đào tạo</li><li>Chuẩn hóa cách làm việc trong phòng TCKT</li><li>Lộ trình phát triển nhân sự tài chính rõ ràng</li></ul></div>
+</div>
+<p style="margin-top:26px"><a class="btn" href="tel:0965049434">Gọi tư vấn: 0965 049 434</a> <a class="btn ghost" href="#chu-dn">Xem chương trình khác</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div>
+      <p class="brand">ACAC <span>GROUP</span></p>
+      <p>Công ty Cổ phần ACAC Academy — hệ sinh thái dịch vụ, tư vấn và huấn luyện Tài chính – Kế toán – Thuế.</p>
+      <p><i>“Kiến tạo hệ thống. Nâng tầm con người. Đồng hành thịnh vượng.”</i><br/>Build a Value – Build a Success</p>
+    </div>
+    <div>
+      <h4>Dịch vụ &amp; Đào tạo</h4>
+      <a href="#dich-vu">Dịch vụ kế toán — 8 gói</a>
+      <a href="#khoa-hoc">Khóa học dành cho kế toán</a>
+      <a href="#chu-dn">Khóa học dành cho chủ doanh nghiệp</a>
+      <a href="#dich-vu-khac">Sách &amp; dịch vụ khác</a>
+      <a href="#thu-vien">Thư viện kiến thức</a>
+    </div>
+    <div>
+      <h4>Về ACAC</h4>
+      <a href="#ve-acac">Giới thiệu &amp; tầm nhìn</a>
+      <a href="#ve-acac">Đội ngũ chuyên gia</a>
+      <a href="#ve-acac">Mạng lưới 79 đơn vị</a>
+      <a href="#ve-acac">Báo chí &amp; sự kiện</a>
+      <a href="#cam-nhan">Cảm nhận khách hàng</a>
+    </div>
+    <div>
+      <h4>Liên hệ</h4>
+      <p>Trụ sở: Tầng 9, Tòa nhà Zodiac, Số 1 Ngõ 19 Duy Tân, Phường Cầu Giấy, Hà Nội</p>
+      <p>Hotline/Zalo: <a href="tel:0964634525" style="display:inline;padding:0">0964 634 525</a><br/>Khóa CEO: <a href="tel:0965049434" style="display:inline;padding:0">0965 049 434</a></p>
+      <p>Email: <a href="mailto:hocvienacac@gmail.com" style="display:inline;padding:0">hocvienacac@gmail.com</a></p>
+      <p>Website: acac.vn · elearning.acac.vn<br/>Giờ làm việc: 8:30 – 18:00</p>
+    </div>
+  </div>
+  <div class="copyright"><span>© 2026 ACAC Group — Công ty Cổ phần ACAC Academy. Bảo lưu mọi quyền.</span><span>Bản demo website phục vụ duyệt nội dung &amp; thiết kế.</span></div>
+</div></footer>
+</div>
