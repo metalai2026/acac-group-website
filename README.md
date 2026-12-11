@@ -1,12 +1,20 @@
-# ACAC Group — Website demo hoàn chỉnh
+# ACAC Group — Website hoàn chỉnh (7 trang)
 
-Bản demo website ACAC Group (7 mục: Về ACAC, Dịch vụ kế toán, Khóa học kế toán, Khóa học chủ DN, Dịch vụ khác, Thư viện kiến thức, Cảm nhận khách hàng), giữ đúng tone đỏ #EC2033 trên nền trắng, hero hồng rất nhạt.
+Website ACAC Group gồm 7 trang, mỗi mục 1 trang. Bấm vào mục nào trên menu sẽ mở sang trang chứa nội dung mục đó.
 
-Nội dung đã rà soát theo Hồ sơ năng lực ACAC 2026 và acac.vn (tên chuyên gia Bùi Thị Thu Hướng, mạng lưới 79 đơn vị, giá niêm yết khóa học, 3 link báo đã xác minh).
+- `VeACAC.dc.html` — Về ACAC (trang mở đầu, mở ra khi vào địa chỉ gốc của web)
+- `DichVu.dc.html` — Dịch vụ kế toán
+- `KhoaKeToan.dc.html` — Khóa học kế toán
+- `KhoaCEO.dc.html` — Khóa học chủ doanh nghiệp
+- `DichVuKhac.dc.html` — Dịch vụ khác
+- `ThuVien.dc.html` — Thư viện kiến thức
+- `CamNhan.dc.html` — Cảm nhận khách hàng
+
+Nội dung mỗi trang giữ nguyên 100% file gốc đã gửi (chữ, thẻ, ảnh).
 
 ## Cách sửa nội dung trực tiếp trên trình duyệt (không cần cài code)
 
-1. Mở file `index.html` trong repo này trên github.com.
+1. Mở file `.dc.html` của mục cần sửa trong repo này trên github.com.
 2. Bấm biểu tượng cây bút (Edit this file) ở góc phải.
 3. Sửa chữ trực tiếp trong file, kéo xuống cuối bấm **Commit changes**.
 4. Web sẽ cập nhật theo bản mới nhất trên nhánh `main`.
@@ -15,4 +23,4 @@ Lưu ý: chỉ sửa phần chữ/nội dung, đừng xóa các thẻ HTML xung 
 
 ## Xem web trực tiếp
 
-Bật GitHub Pages cho repo này (Settings → Pages → Branch: main, Folder: / (root)) để xem tại `https://metalai2026.github.io/acac-group-website/`.
+GitHub Pages (nhánh `main`, thư mục gốc `/`): `https://metalai2026.github.io/acac-group-website/` — mở ra trang Về ACAC.
